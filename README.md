@@ -165,12 +165,6 @@ simulation with:
 - [`outputs/`](outputs/) and [`evidence/`](evidence/) contain selected results
   and audits. The [evidence index](evidence/README.md) identifies their scope.
 
-**The current repository does not yet support an exact replay of all reported
-studies.** Full episode banks and some historical traces are missing. Historical final protocols check earlier source paths and hashes. The replay
-above uses a clearly identified derived archive with recomputed metadata
-hashes. The pilot uses the current integration and produces a new exploratory run. It does not reproduce every
-external-baseline comparison or establish an exact match with archived results.
-
 Historical report generators retain a few French strings where changing them
 would break archived report recognition or frozen fingerprints. New interfaces
 and documentation are in English. See [the documentation index](docs/README.md)
