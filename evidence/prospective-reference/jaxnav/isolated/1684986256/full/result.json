@@ -1,0 +1,1033 @@
+{
+  "selection": {
+    "methods": {
+      "cora": 7,
+      "status_quo": 0,
+      "best_observed": 1,
+      "point_estimate": 7,
+      "best_observed_mean": 1
+    },
+    "affine": {
+      "status": "partial",
+      "strategy": "optimal",
+      "intervals": [
+        {
+          "target": 0,
+          "identifiable": true,
+          "center": 0.0,
+          "radius": 0.0,
+          "lower": 0.0,
+          "upper": 0.0,
+          "weights": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "statistical_radius": 0.0,
+          "bias_amplification": 0.0
+        },
+        {
+          "target": 1,
+          "identifiable": true,
+          "center": 0.17389391899108886,
+          "radius": 0.0,
+          "lower": 0.17389391899108886,
+          "upper": 0.17389391899108886,
+          "weights": [
+            -1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "statistical_radius": 0.0,
+          "bias_amplification": 0.0
+        },
+        {
+          "target": 2,
+          "identifiable": true,
+          "center": -0.08068490982055664,
+          "radius": 0.0,
+          "lower": -0.08068490982055664,
+          "upper": -0.08068490982055664,
+          "weights": [
+            -1.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "statistical_radius": 0.0,
+          "bias_amplification": 0.0
+        },
+        {
+          "target": 3,
+          "identifiable": true,
+          "center": 0.08616016387939453,
+          "radius": 0.0,
+          "lower": 0.08616016387939453,
+          "upper": 0.08616016387939453,
+          "weights": [
+            -1.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "statistical_radius": 0.0,
+          "bias_amplification": 0.0
+        },
+        {
+          "target": 4,
+          "identifiable": true,
+          "center": -1.9079778385162354,
+          "radius": 0.0,
+          "lower": -1.9079778385162354,
+          "upper": -1.9079778385162354,
+          "weights": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "statistical_radius": 0.0,
+          "bias_amplification": 0.0
+        },
+        {
+          "target": 5,
+          "identifiable": true,
+          "center": -1.8993146812915802,
+          "radius": 0.0,
+          "lower": -1.8993146812915802,
+          "upper": -1.8993146812915802,
+          "weights": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "statistical_radius": 0.0,
+          "bias_amplification": 0.0
+        },
+        {
+          "target": 6,
+          "identifiable": true,
+          "center": 0.04677509307861328,
+          "radius": 0.0,
+          "lower": 0.04677509307861328,
+          "upper": 0.04677509307861328,
+          "weights": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          "statistical_radius": 0.0,
+          "bias_amplification": 0.0
+        },
+        {
+          "target": 7,
+          "identifiable": true,
+          "center": 0.2206690120697019,
+          "radius": 4e-06,
+          "lower": 0.2206650120697019,
+          "upper": 0.2206730120697019,
+          "weights": [
+            -1.9999999999999996,
+            1.0,
+            -1.7319164559654057e-16,
+            -1.7319164559654057e-16,
+            -6.658191902767089e-18,
+            -2.287027968277984e-16,
+            0.9999999999999999,
+            -6.658191902767089e-18
+          ],
+          "statistical_radius": 0.0,
+          "bias_amplification": 4.0
+        },
+        {
+          "target": 8,
+          "identifiable": true,
+          "center": -0.033909816741944834,
+          "radius": 3.999999999999999e-06,
+          "lower": -0.03391381674194483,
+          "upper": -0.03390581674194484,
+          "weights": [
+            -1.9999999999999996,
+            1.1102230246251565e-16,
+            0.9999999999999998,
+            -2.260058558042449e-16,
+            -3.1716826494842474e-17,
+            -1.4273912895735814e-16,
+            0.9999999999999993,
+            1.625722028145599e-16
+          ],
+          "statistical_radius": 0.0,
+          "bias_amplification": 3.999999999999999
+        },
+        {
+          "target": 9,
+          "identifiable": true,
+          "center": 0.1329352569580069,
+          "radius": 3.999999999999999e-06,
+          "lower": 0.1329312569580069,
+          "upper": 0.1329392569580069,
+          "weights": [
+            -1.9999999999999996,
+            0.0,
+            -6.216934313402492e-17,
+            0.9999999999999996,
+            1.3211968617537748e-16,
+            -2.287027968277984e-16,
+            0.9999999999999996,
+            2.9865313986915096e-16
+          ],
+          "statistical_radius": 0.0,
+          "bias_amplification": 3.999999999999999
+        },
+        {
+          "target": 10,
+          "identifiable": true,
+          "center": -1.8612027454376219,
+          "radius": 4e-06,
+          "lower": -1.8612067454376218,
+          "upper": -1.861198745437622,
+          "weights": [
+            -1.9999999999999996,
+            3.3306690738754696e-16,
+            -4.149010030665402e-16,
+            -8.183409567899324e-17,
+            0.9999999999999998,
+            1.1245493363040916e-16,
+            0.9999999999999997,
+            1.957216604772959e-16
+          ],
+          "statistical_radius": 0.0,
+          "bias_amplification": 4.0
+        },
+        {
+          "target": 11,
+          "identifiable": true,
+          "center": -1.8525395882129672,
+          "radius": 3.999999999999999e-06,
+          "lower": -1.852543588212967,
+          "upper": -1.8525355882129673,
+          "weights": [
+            -1.9999999999999996,
+            0.0,
+            -6.216934313402492e-17,
+            -1.1768049436528274e-16,
+            1.598752617910064e-16,
+            0.9999999999999998,
+            0.9999999999999996,
+            -2.0094722121216948e-16
+          ],
+          "statistical_radius": 0.0,
+          "bias_amplification": 3.9999999999999996
+        },
+        {
+          "target": 12,
+          "identifiable": true,
+          "center": -1.9208116030693054,
+          "radius": 0.0,
+          "lower": -1.9208116030693054,
+          "upper": -1.9208116030693054,
+          "weights": [
+            -1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "statistical_radius": 0.0,
+          "bias_amplification": 0.0
+        },
+        {
+          "target": 13,
+          "identifiable": true,
+          "center": -1.7469176840782177,
+          "radius": 3.999999999999999e-06,
+          "lower": -1.7469216840782176,
+          "upper": -1.7469136840782178,
+          "weights": [
+            -2.0,
+            0.9999999999999994,
+            1.4908749769679228e-16,
+            -1.7445955996981203e-17,
+            -7.295710722823903e-17,
+            -1.7445955996981203e-17,
+            -7.295710722823903e-17,
+            0.9999999999999996
+          ],
+          "statistical_radius": 0.0,
+          "bias_amplification": 3.999999999999999
+        },
+        {
+          "target": 14,
+          "identifiable": false,
+          "center": null,
+          "radius": null,
+          "lower": null,
+          "upper": null,
+          "weights": null,
+          "statistical_radius": null,
+          "bias_amplification": null
+        },
+        {
+          "target": 15,
+          "identifiable": false,
+          "center": null,
+          "radius": null,
+          "lower": null,
+          "upper": null,
+          "weights": null,
+          "statistical_radius": null,
+          "bias_amplification": null
+        },
+        {
+          "target": 16,
+          "identifiable": false,
+          "center": null,
+          "radius": null,
+          "lower": null,
+          "upper": null,
+          "weights": null,
+          "statistical_radius": null,
+          "bias_amplification": null
+        },
+        {
+          "target": 17,
+          "identifiable": false,
+          "center": null,
+          "radius": null,
+          "lower": null,
+          "upper": null,
+          "weights": null,
+          "statistical_radius": null,
+          "bias_amplification": null
+        },
+        {
+          "target": 18,
+          "identifiable": false,
+          "center": null,
+          "radius": null,
+          "lower": null,
+          "upper": null,
+          "weights": null,
+          "statistical_radius": null,
+          "bias_amplification": null
+        },
+        {
+          "target": 19,
+          "identifiable": false,
+          "center": null,
+          "radius": null,
+          "lower": null,
+          "upper": null,
+          "weights": null,
+          "statistical_radius": null,
+          "bias_amplification": null
+        }
+      ],
+      "target_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "experiment_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        12
+      ],
+      "weights": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -1.9999999999999996,
+          1.0,
+          -1.7319164559654057e-16,
+          -1.7319164559654057e-16,
+          -6.658191902767089e-18,
+          -2.287027968277984e-16,
+          0.9999999999999999,
+          -6.658191902767089e-18
+        ],
+        [
+          -1.9999999999999996,
+          1.1102230246251565e-16,
+          0.9999999999999998,
+          -2.260058558042449e-16,
+          -3.1716826494842474e-17,
+          -1.4273912895735814e-16,
+          0.9999999999999993,
+          1.625722028145599e-16
+        ],
+        [
+          -1.9999999999999996,
+          0.0,
+          -6.216934313402492e-17,
+          0.9999999999999996,
+          1.3211968617537748e-16,
+          -2.287027968277984e-16,
+          0.9999999999999996,
+          2.9865313986915096e-16
+        ],
+        [
+          -1.9999999999999996,
+          3.3306690738754696e-16,
+          -4.149010030665402e-16,
+          -8.183409567899324e-17,
+          0.9999999999999998,
+          1.1245493363040916e-16,
+          0.9999999999999997,
+          1.957216604772959e-16
+        ],
+        [
+          -1.9999999999999996,
+          0.0,
+          -6.216934313402492e-17,
+          -1.1768049436528274e-16,
+          1.598752617910064e-16,
+          0.9999999999999998,
+          0.9999999999999996,
+          -2.0094722121216948e-16
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          -2.0,
+          0.9999999999999994,
+          1.4908749769679228e-16,
+          -1.7445955996981203e-17,
+          -7.295710722823903e-17,
+          -1.7445955996981203e-17,
+          -7.295710722823903e-17,
+          0.9999999999999996
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "radii": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4e-06,
+        3.999999999999999e-06,
+        3.999999999999999e-06,
+        4e-06,
+        3.999999999999999e-06,
+        0.0,
+        3.999999999999999e-06,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "suggested_index": 7,
+      "selected_index": 7,
+      "unsupported_targets": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "solver_diagnostics": [
+        {
+          "target": 0,
+          "equality_residual": 0.0,
+          "tolerance": 1e-08,
+          "formal_arithmetic_verified": false,
+          "status": "baseline",
+          "chosen": "zero"
+        },
+        {
+          "target": 1,
+          "equality_residual": 0.0,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "solver_status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "converged": true,
+          "solver_objective": 0.0,
+          "solver_equality_residual": 0.0,
+          "status": "feasible",
+          "chosen": "direct"
+        },
+        {
+          "target": 2,
+          "equality_residual": 0.0,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "solver_status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "converged": true,
+          "solver_objective": 0.0,
+          "solver_equality_residual": 0.0,
+          "status": "feasible",
+          "chosen": "direct"
+        },
+        {
+          "target": 3,
+          "equality_residual": 0.0,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "solver_status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "converged": true,
+          "solver_objective": 0.0,
+          "solver_equality_residual": 0.0,
+          "status": "feasible",
+          "chosen": "direct"
+        },
+        {
+          "target": 4,
+          "equality_residual": 0.0,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "solver_status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "converged": true,
+          "solver_objective": 0.0,
+          "solver_equality_residual": 0.0,
+          "status": "feasible",
+          "chosen": "direct"
+        },
+        {
+          "target": 5,
+          "equality_residual": 0.0,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "solver_status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "converged": true,
+          "solver_objective": 0.0,
+          "solver_equality_residual": 0.0,
+          "status": "feasible",
+          "chosen": "direct"
+        },
+        {
+          "target": 6,
+          "equality_residual": 0.0,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "solver_status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "converged": true,
+          "solver_objective": 0.0,
+          "solver_equality_residual": 0.0,
+          "status": "feasible",
+          "chosen": "direct"
+        },
+        {
+          "target": 7,
+          "equality_residual": 3.3306690738754696e-16,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "solver_status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "converged": true,
+          "solver_objective": 4e-06,
+          "solver_equality_residual": 0.0,
+          "status": "feasible",
+          "chosen": "minimum_norm"
+        },
+        {
+          "target": 8,
+          "equality_residual": 7.771561172376096e-16,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "solver_status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "converged": true,
+          "solver_objective": 4e-06,
+          "solver_equality_residual": 0.0,
+          "status": "feasible",
+          "chosen": "minimum_norm"
+        },
+        {
+          "target": 9,
+          "equality_residual": 4.440892098500626e-16,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "solver_status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "converged": true,
+          "solver_objective": 4e-06,
+          "solver_equality_residual": 0.0,
+          "status": "feasible",
+          "chosen": "minimum_norm"
+        },
+        {
+          "target": 10,
+          "equality_residual": 4.149010030665402e-16,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "solver_status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "converged": true,
+          "solver_objective": 4e-06,
+          "solver_equality_residual": 0.0,
+          "status": "feasible",
+          "chosen": "minimum_norm"
+        },
+        {
+          "target": 11,
+          "equality_residual": 4.440892098500626e-16,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "solver_status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "converged": true,
+          "solver_objective": 4e-06,
+          "solver_equality_residual": 0.0,
+          "status": "feasible",
+          "chosen": "minimum_norm"
+        },
+        {
+          "target": 12,
+          "equality_residual": 0.0,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "solver_status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "converged": true,
+          "solver_objective": 0.0,
+          "solver_equality_residual": 0.0,
+          "status": "feasible",
+          "chosen": "direct"
+        },
+        {
+          "target": 13,
+          "equality_residual": 7.771561172376096e-16,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "solver_status": 0,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "converged": true,
+          "solver_objective": 4e-06,
+          "solver_equality_residual": 0.0,
+          "status": "feasible",
+          "chosen": "minimum_norm"
+        },
+        {
+          "target": 14,
+          "equality_residual": 1.0,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "status": "unidentifiable"
+        },
+        {
+          "target": 15,
+          "equality_residual": 1.0,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "status": "unidentifiable"
+        },
+        {
+          "target": 16,
+          "equality_residual": 1.0,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "status": "unidentifiable"
+        },
+        {
+          "target": 17,
+          "equality_residual": 1.0,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "status": "unidentifiable"
+        },
+        {
+          "target": 18,
+          "equality_residual": 1.0,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "status": "unidentifiable"
+        },
+        {
+          "target": 19,
+          "equality_residual": 1.0,
+          "tolerance": 2e-08,
+          "formal_arithmetic_verified": false,
+          "status": "unidentifiable"
+        }
+      ],
+      "weights_use_means": false,
+      "formal_arithmetic_verified": false,
+      "adoption_authorized": false,
+      "scope": "Numerical affine reconstruction conditional on the declared simultaneous coordinate bounds and uniform model residual bound."
+    },
+    "model_status": "unsupported",
+    "adoption_authorized": false,
+    "selection_information": "fixed public observations, costs and features only"
+  },
+  "evaluation": {
+    "format": "cora-prospective-result-v1",
+    "domain": "jaxnav",
+    "context": "isolated",
+    "scene_seed": 1684986256,
+    "access": "full",
+    "prefix": 8,
+    "budget": null,
+    "assumptions": {
+      "H1": "assumed for pre-execution atomic installation; intermediate swaps not executed",
+      "H2": "established for declared finite catalogue and graph, not physical transitions",
+      "H3": "assumed pre-specified structural bound; not established by this adapter",
+      "H4": "established zero rollout noise conditional on fixed deterministic scene and controller",
+      "H5": "fixed rank-first probe prefix, independently of scene returns"
+    },
+    "C1": {
+      "target_count": 20,
+      "identifiable_fraction": 0.7,
+      "finite_fraction": 0.7,
+      "mean_finite_width": 3.4285714285714277e-06,
+      "mean_untested_finite_width": 7.999999999999998e-06,
+      "mean_untested_bias_amplification": 3.9999999999999996
+    },
+    "C2": {
+      "model_status": "unsupported",
+      "bound_status": "conditional on declared assumptions; no deployment authorization",
+      "coverage_by_target": [
+        {
+          "target": 0,
+          "status": "covered",
+          "point_covered": true
+        },
+        {
+          "target": 1,
+          "status": "covered",
+          "point_covered": true
+        },
+        {
+          "target": 2,
+          "status": "covered",
+          "point_covered": true
+        },
+        {
+          "target": 3,
+          "status": "covered",
+          "point_covered": true
+        },
+        {
+          "target": 4,
+          "status": "covered",
+          "point_covered": true
+        },
+        {
+          "target": 5,
+          "status": "covered",
+          "point_covered": true
+        },
+        {
+          "target": 6,
+          "status": "covered",
+          "point_covered": true
+        },
+        {
+          "target": 7,
+          "status": "covered",
+          "point_covered": true
+        },
+        {
+          "target": 8,
+          "status": "covered",
+          "point_covered": true
+        },
+        {
+          "target": 9,
+          "status": "covered",
+          "point_covered": true
+        },
+        {
+          "target": 10,
+          "status": "covered",
+          "point_covered": true
+        },
+        {
+          "target": 11,
+          "status": "covered",
+          "point_covered": true
+        },
+        {
+          "target": 12,
+          "status": "covered",
+          "point_covered": true
+        },
+        {
+          "target": 13,
+          "status": "covered",
+          "point_covered": true
+        }
+      ],
+      "point_coverage_fraction_of_all_targets": 0.7,
+      "point_simultaneous_coverage_finite": true,
+      "simultaneous_coverage_class": "covered"
+    },
+    "C3": {
+      "cora": {
+        "selected": 7,
+        "gain_reference_point": 0.22066901206970216,
+        "regret_reference_point": 0.0,
+        "abstained": false,
+        "selected_untested": true,
+        "harmful_reference_point": false,
+        "gain_reference_interval": [
+          0.22066901206970216,
+          0.22066901206970216
+        ],
+        "regret_reference_interval": [
+          0.0,
+          0.0
+        ],
+        "harmful_reference_class": "not_harmful"
+      },
+      "status_quo": {
+        "selected": 0,
+        "gain_reference_point": 0.0,
+        "regret_reference_point": 0.22066901206970216,
+        "abstained": true,
+        "selected_untested": false,
+        "harmful_reference_point": false,
+        "gain_reference_interval": [
+          0.0,
+          0.0
+        ],
+        "regret_reference_interval": [
+          0.22066901206970213,
+          0.22066901206970213
+        ],
+        "harmful_reference_class": "not_harmful"
+      },
+      "best_observed": {
+        "selected": 1,
+        "gain_reference_point": 0.17389391899108886,
+        "regret_reference_point": 0.0467750930786133,
+        "abstained": false,
+        "selected_untested": false,
+        "harmful_reference_point": false,
+        "gain_reference_interval": [
+          0.17389391899108886,
+          0.17389391899108886
+        ],
+        "regret_reference_interval": [
+          0.04677509307861305,
+          0.04677509307861305
+        ],
+        "harmful_reference_class": "not_harmful"
+      },
+      "point_estimate": {
+        "selected": 7,
+        "gain_reference_point": 0.22066901206970216,
+        "regret_reference_point": 0.0,
+        "abstained": false,
+        "selected_untested": true,
+        "harmful_reference_point": false,
+        "gain_reference_interval": [
+          0.22066901206970216,
+          0.22066901206970216
+        ],
+        "regret_reference_interval": [
+          0.0,
+          0.0
+        ],
+        "harmful_reference_class": "not_harmful"
+      },
+      "best_observed_mean": {
+        "selected": 1,
+        "gain_reference_point": 0.17389391899108886,
+        "regret_reference_point": 0.0467750930786133,
+        "abstained": false,
+        "selected_untested": false,
+        "harmful_reference_point": false,
+        "gain_reference_interval": [
+          0.17389391899108886,
+          0.17389391899108886
+        ],
+        "regret_reference_interval": [
+          0.04677509307861305,
+          0.04677509307861305
+        ],
+        "harmful_reference_class": "not_harmful"
+      }
+    },
+    "methods": {
+      "cora": 7,
+      "status_quo": 0,
+      "best_observed": 1,
+      "point_estimate": 7,
+      "best_observed_mean": 1
+    },
+    "reference_role": "independent finite reference, not exact unless explicitly established",
+    "H3_diagnostic": {
+      "status": "compatible",
+      "reference_minimax_residual": 1.1175870895385742e-07,
+      "residual_interval": [
+        1.1175870895385742e-07,
+        1.1175870895385742e-07
+      ],
+      "declared_bound": 1e-06,
+      "scope": "finite catalogue and scene only; H3 is not established generally",
+      "uncertainty": "conditional on simultaneous reference error bounds; floating-point LP",
+      "solver_status": 0,
+      "formal_arithmetic_verified": false,
+      "maximum_reference_radius": 0.0,
+      "numerical_tolerance": 1.000001111758709e-08
+    }
+  },
+  "design_comparison": {
+    "addition": {
+      "experiment_count": 8,
+      "budget": 8,
+      "identifiable_fraction": 0.7,
+      "mean_finite_width": 3.4285714285714277e-06
+    },
+    "repetition": {
+      "experiment_count": 4,
+      "budget": 8,
+      "identifiable_fraction": 0.2,
+      "mean_finite_width": 0.0
+    },
+    "common_finite_nonbaseline_target_count": 3,
+    "mean_width_difference_common_finite_nonbaseline": 0.0,
+    "interpretation": "Fixed-design descriptive comparison; overall finite-width means may cover different targets. Common-target width differences exclude the zero-width baseline."
+  }
+}

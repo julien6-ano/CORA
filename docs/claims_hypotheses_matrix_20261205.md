@@ -1,5 +1,7 @@
 # Assumptions and results matrix for the in-depth campaign
 
+> Historical campaign numbering differs from the later article. See the [claim mapping](README.md#historical-claim-numbering).
+
 Status as of December 5, 2026. The JaxNav campaign is complete and audited; the
 4,096-episode BRASIER pilot is complete and audited. The probabilistic bounds
 below concern mean returns, not the safety of each trajectory. Conditional
@@ -32,8 +34,8 @@ assumptions and numerical solver tolerance remain limits on the conclusions.
   establish that CORA has no utility in BRASIER.
 
 Detailed results and risk allocation are in the audited protocols and outputs:
-[JaxNav](jaxnav_deep_campaign_protocol_20261205.md),
-[BRASIER](brasier_precision_prefix_pilot_20261205.md), and
-[paired calibration](paired_h3_calibration.md). On December 5, 2026, the author
+JaxNav (not included: `jaxnav_deep_campaign_protocol_20261205.md`),
+BRASIER (not included: `brasier_precision_prefix_pilot_20261205.md`), and
+paired calibration (not included: `paired_h3_calibration.md`). On December 5, 2026, the author
 stated that publication of the BRASIER code was authorized; no public repository
 or reviewer access had yet been established.

@@ -30,14 +30,43 @@ def write_json(path, data):
     temporary.replace(path)
 
 
-def sources():
+def external_brasier_directory():
+    """Use the explicit checkout first, then the bundled simulator, if present."""
+    explicit = os.environ.get("CORA_BRASIER_DIR")
+    if explicit:
+        return explicit
+    bundled = ROOT / "dependencies/BRASIER"
+    return str(bundled) if bundled.is_dir() else None
+
+
+def sources(*, legacy=False):
     paths = [ROOT / "pyproject.toml", ROOT / "requirements-lock.txt", Path(__file__).resolve(),
              ROOT / "scripts/generate_icaps_conditioned_values.py",
-             ROOT / "scripts/freeze_prospective_final.py", ROOT / "scripts/merge_prospective_campaign.py",
-             ROOT / "third_party/brasier/pyproject.toml", ROOT / "third_party/brasier/CORA_PROVENANCE.json"]
-    for folder in ("src/cora", "third_party/JaxMARL/jaxmarl", "third_party/brasier/src"):
+             ROOT / "scripts/freeze_prospective_final.py", ROOT / "scripts/merge_prospective_campaign.py"]
+    external_brasier = None if legacy else external_brasier_directory()
+    folders = ["src/cora", "third_party/JaxMARL/jaxmarl"]
+    if not external_brasier:
+        # Preserve the source key names and strict checks of historical seals.
+        paths.extend([ROOT / "third_party/brasier/pyproject.toml",
+                      ROOT / "third_party/brasier/CORA_PROVENANCE.json"])
+        folders.append("third_party/brasier/src")
+    for folder in folders:
         paths.extend((ROOT / folder).rglob("*.py"))
-    return {str(p.relative_to(ROOT)): sha256(p) for p in sorted(set(paths))}
+    result = {str(p.relative_to(ROOT)): sha256(p) for p in sorted(set(paths))}
+    if external_brasier:
+        from cora.reconfiguration.brasier_external import load_external_brasier
+
+        # Verify the engine before recording its hashes. The different prefix
+        # makes this provenance distinct from the original frozen snapshot.
+        load_external_brasier(external_brasier)
+        external = Path(external_brasier).expanduser().resolve()
+        simulator = external / "src/brasier"
+        result.update({"external/BRASIER/" + p.relative_to(external).as_posix(): sha256(p)
+                       for p in sorted(simulator.rglob("*.py"))})
+        result["external/BRASIER/pyproject.toml"] = sha256(external / "pyproject.toml")
+        if not (ROOT / "third_party/JaxMARL/jaxmarl/__init__.py").is_file():
+            raise FileNotFoundError("Initialize the JaxMARL Git submodule before running a pilot")
+    return result
 
 
 def shard_seeds(cfg, shard_index=None, shard_count=None):
@@ -62,6 +91,13 @@ def run(config_path, destination, pilot_manifest=None, shard_index=None, shard_c
     cfg = json.loads(config_path.read_text())
     if cfg.get("format") != "cora-prospective-campaign-v1" or cfg.get("stage") not in ("pilot", "final"):
         raise ValueError("An explicitly frozen pilot or final protocol is required")
+    if cfg["stage"] == "final" and os.environ.get("CORA_BRASIER_DIR"):
+        raise ValueError("Historical final seals cannot be replayed with an external BRASIER checkout")
+    if cfg["stage"] == "pilot" and not os.environ.get("CORA_BRASIER_DIR"):
+        bundled = external_brasier_directory()
+        if bundled:
+            # Physical adapters and child processes use the same verified tree.
+            os.environ["CORA_BRASIER_DIR"] = bundled
     seeds = cfg["scene_seeds"]
     if not seeds or len(set(seeds)) != len(seeds) or any(type(s) is not int or s < 0 for s in seeds):
         raise ValueError("Independent scene seeds must be unique nonnegative integers")
@@ -79,14 +115,15 @@ def run(config_path, destination, pilot_manifest=None, shard_index=None, shard_c
             raise ValueError("Pilot and final scene seeds overlap")
         if not cfg.get("primary_analysis") or not cfg.get("sample_size_basis"):
             raise ValueError("Final primary analysis and sample-size basis must be prespecified")
-        if cfg.get("final_source_sha256") != sources():
+        if cfg.get("final_source_sha256") != sources(legacy=True):
             raise ValueError("Scientific sources differ from the frozen final protocol")
         if cfg.get("secondary_calibration", {}).get("pilot_manifest_sha256") != cfg["pilot_manifest_sha256"]:
             raise ValueError("Exploratory calibration must be frozen from the declared pilot")
     seeds, shard = shard_seeds(cfg, shard_index, shard_count)
     destination.mkdir(parents=True, exist_ok=False)
     started = time.monotonic()
-    manifest = {"config": cfg, "config_sha256": sha256(config_path), "source_sha256": sources(),
+    legacy_sources = cfg["stage"] == "final"
+    manifest = {"config": cfg, "config_sha256": sha256(config_path), "source_sha256": sources(legacy=legacy_sources),
                 "status": "running", "platform": platform.platform(), "python": sys.version,
                 "command": sys.argv, "shard": shard,
                 "disclaimer": "conditional simulator assessment; H3 remains assumed"}
@@ -167,7 +204,7 @@ def run(config_path, destination, pilot_manifest=None, shard_index=None, shard_c
         if calibrated_results:
             write_json(destination / "calibrated_results.json", calibrated_results)
             write_json(destination / "calibrated_report.json", report(calibrated_results))
-        if sources() != manifest["source_sha256"]:
+        if sources(legacy=legacy_sources) != manifest["source_sha256"]:
             raise RuntimeError("Scientific sources changed during run; preserve but do not use results")
         manifest["artifacts_sha256"] = {
             str(path.relative_to(destination)): sha256(path)

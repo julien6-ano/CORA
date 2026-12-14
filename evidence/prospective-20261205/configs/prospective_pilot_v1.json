@@ -1,0 +1,32 @@
+{
+  "format": "cora-prospective-campaign-v1",
+  "stage": "pilot",
+  "purpose": "Development and resource pilot; no confirmatory inference",
+  "scene_seeds": [985001, 985002],
+  "access": ["full", "restricted"],
+  "controlled": {"count": 20, "master_seed": 984000},
+  "jaxnav": {
+    "contexts": ["isolated", "shared"],
+    "horizon": 120,
+    "gamma": 0.99,
+    "prefix": 8,
+    "structural_bounds": {"isolated": 0.000001, "shared": 0.8274588137865074}
+  },
+  "brasier": {
+    "contexts": ["forecast_day", "open_season"],
+    "horizon": 120,
+    "experiment_count": 11,
+    "observation_repetitions": 8,
+    "calibration_repetitions": 2,
+    "reference_repetitions": 8,
+    "edit_cost": 0.25,
+    "structural_bound": 0.1,
+    "delta": 0.05,
+    "chunk": 1
+  },
+  "notes": [
+    "Pilot values and structural bounds are not confirmatory and do not establish H3.",
+    "Final seeds, sample size, bounds and primary comparisons must be fixed in a new protocol before final observations.",
+    "BRASIER reference means are independent finite Monte Carlo estimates."
+  ]
+}

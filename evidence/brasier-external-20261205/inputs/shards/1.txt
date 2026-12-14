@@ -1,0 +1,8 @@
+forecast_day 396910116
+forecast_day 502509122
+forecast_day 1153082582
+forecast_day 820023914
+open_season 544105694
+open_season 1553235466
+open_season 499448536
+open_season 398458819

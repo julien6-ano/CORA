@@ -1,0 +1,48 @@
+{
+  "format": "cora-derived-jaxnav-external-snapshot-v1",
+  "derived_archive_sha256": "b1f721128393db0dd791871cf15412d8954e416c09728bcfe31d1c3cc8f58bba",
+  "original_seal_sha256": "454a43dd1093aaeab3ab180fa24074cd4f98902546b9c2a75ce0ab5f33195cd4",
+  "original_source_snapshot_sha256": "55c53ea9a4dd0ce80a09d6e1d37e076fb67b3842a1a679570f314f2916218da0",
+  "original_analysis_snapshot_sha256": "35b7e3e97bc06824c5934ccaedc64c77b1d8a0011ee588e5e7ccfda4cab7b889",
+  "derived_seal_sha256": "3f2f2bf94dd483d429b2835eeaf4279176b83cd7f4709f93ea7dff6d9bb42c7c",
+  "assessment_seeds": 200,
+  "scientific_protocol_sha256": "85e2979bc96c7d18bf621d6f3b213a70ac0acb4ae3876d137ab414aa79c6a37e",
+  "modified_source_files": [
+    {
+      "path": "third_party/brasier/README.md",
+      "original_sha256": "5840a27bae02a6e822d9a5dcdb71d2451a39e759bbba6c9e159cb0d15cf0352d",
+      "derived_sha256": "80a07238019c6f4398ae97a04f2a8570c42c48b9b45a8478886ec696e275a3b2"
+    },
+    {
+      "path": "third_party/JaxMARL/jaxmarl/environments/jaxnav/maps/grid_map.py",
+      "original_sha256": "c8c543dbda9a802e69884e34ec2c43aaef3cce17c0fd419abd66d66c96be493d",
+      "derived_sha256": "d6ae74afe4bbde886528d6334cf44c3c4f53623a86ddac183491cbd26e5d4197"
+    },
+    {
+      "path": "pyproject.toml",
+      "original_sha256": "43b7877b3d8664985dd178c5e4194ab386627540eac7c3ea6c2ea6feb5768e33",
+      "derived_sha256": "a849ddac27cf529ed01f8dc4f59e7a6fe121dbadc5f753d0ea1d1ee197b16536"
+    },
+    {
+      "path": "scripts/external_baseline_jaxnav_grid5000.py",
+      "original_sha256": "ed129215e61e0c26ed8df3e0c1eb8db192e9f72e2a5bc8ae9151b5d38e5a7a95",
+      "derived_sha256": "4f6bd555ab5860b5bdcaa3ade1d50533a5d1c6944ca7633d83cbce93af77d248"
+    },
+    {
+      "path": "scripts/jaxnav_deep_grid5000.py",
+      "original_sha256": "775273ef69fb73017baf02dc70155eaf7533281f1d0b8b022e8670ae06b91c70",
+      "derived_sha256": "474ba06e47a21e0f867ab5cfb8a4555f70dedd8d7bb66c5b0631551de06f2771"
+    },
+    {
+      "path": "scripts/prospective_grid5000.py",
+      "original_sha256": "1bcd40f2c3a19315602b7fd5aa7046840f2f6bc4a88df6d91c3609f0a8f392fc",
+      "derived_sha256": "939bf8fa841e4a19db840f7174b9c528026ec3ed9c8074a9e2865c2f1cbcc969"
+    },
+    {
+      "path": "third_party/brasier/CORA_PROVENANCE.json",
+      "original_sha256": "a5374e6d6df05585c96a95f86fc0b4df3ff5a105ccc7f9e690938fb1d97c3c35",
+      "derived_sha256": "8cb455f19415f1dec5767b883e6d83163c949a612d1a920cb40e601e83983223"
+    }
+  ],
+  "notice": "Metadata-redacted source package, newly sealed. This is not the historical source seal and must not be used to authenticate original status files. Licenses retain their required attribution."
+}

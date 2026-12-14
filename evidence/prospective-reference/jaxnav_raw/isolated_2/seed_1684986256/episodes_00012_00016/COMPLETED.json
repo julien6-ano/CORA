@@ -1,0 +1,647 @@
+{
+  "format": "cora-conditioned-native-v1",
+  "scene": "isolated",
+  "blocks": 2,
+  "seed": 1684986256,
+  "fingerprint": "ce3d0e44aab6fadbed1cd3c9483451d29bb116fffd291532ef70354d765d001c",
+  "organization_indices": [
+    12,
+    13,
+    14,
+    15
+  ],
+  "returns": [
+    0.3255160450935364,
+    0.5094101428985596,
+    0.3299314081668854,
+    0.513825535774231
+  ],
+  "episode_ids": [
+    "isolated_2/seed_1684986256/organization_00012/stream_0",
+    "isolated_2/seed_1684986256/organization_00013/stream_0",
+    "isolated_2/seed_1684986256/organization_00014/stream_0",
+    "isolated_2/seed_1684986256/organization_00015/stream_0"
+  ],
+  "fields": {
+    "array_0000": {
+      "path": [
+        "action_key"
+      ],
+      "shape": [
+        4,
+        120,
+        2
+      ],
+      "dtype": "uint32"
+    },
+    "array_0001": {
+      "path": [
+        "actions"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "int32"
+    },
+    "array_0002": {
+      "path": [
+        "controller_done_input"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "bool"
+    },
+    "array_0003": {
+      "path": [
+        "controller_hidden"
+      ],
+      "shape": [
+        4,
+        120,
+        6,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "array_0004": {
+      "path": [
+        "done_all"
+      ],
+      "shape": [
+        4,
+        120
+      ],
+      "dtype": "bool"
+    },
+    "array_0005": {
+      "path": [
+        "done_by_agent"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "bool"
+    },
+    "array_0006": {
+      "path": [
+        "final_hidden"
+      ],
+      "shape": [
+        4,
+        6,
+        1
+      ],
+      "dtype": "float32"
+    },
+    "array_0007": {
+      "path": [
+        "info",
+        "AgentC"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "int32"
+    },
+    "array_0008": {
+      "path": [
+        "info",
+        "GoalR"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "int32"
+    },
+    "array_0009": {
+      "path": [
+        "info",
+        "MapC"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "int32"
+    },
+    "array_0010": {
+      "path": [
+        "info",
+        "NumC"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "int32"
+    },
+    "array_0011": {
+      "path": [
+        "info",
+        "Return"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "float32"
+    },
+    "array_0012": {
+      "path": [
+        "info",
+        "TimeO"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "bool"
+    },
+    "array_0013": {
+      "path": [
+        "info",
+        "terminated"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "bool"
+    },
+    "array_0014": {
+      "path": [
+        "next_state",
+        "done"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "bool"
+    },
+    "array_0015": {
+      "path": [
+        "next_state",
+        "ep_done"
+      ],
+      "shape": [
+        4,
+        120
+      ],
+      "dtype": "bool"
+    },
+    "array_0016": {
+      "path": [
+        "next_state",
+        "goal_reached"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "bool"
+    },
+    "array_0017": {
+      "path": [
+        "next_state",
+        "move_term"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "bool"
+    },
+    "array_0018": {
+      "path": [
+        "next_state",
+        "pos"
+      ],
+      "shape": [
+        4,
+        120,
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "array_0019": {
+      "path": [
+        "next_state",
+        "rew_lambda"
+      ],
+      "shape": [
+        4,
+        120
+      ],
+      "dtype": "float32"
+    },
+    "array_0020": {
+      "path": [
+        "next_state",
+        "step"
+      ],
+      "shape": [
+        4,
+        120
+      ],
+      "dtype": "int32"
+    },
+    "array_0021": {
+      "path": [
+        "next_state",
+        "term"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "bool"
+    },
+    "array_0022": {
+      "path": [
+        "next_state",
+        "theta"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "float32"
+    },
+    "array_0023": {
+      "path": [
+        "next_state",
+        "vel"
+      ],
+      "shape": [
+        4,
+        120,
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "array_0024": {
+      "path": [
+        "observations",
+        "agent_0"
+      ],
+      "shape": [
+        4,
+        120,
+        43
+      ],
+      "dtype": "float32"
+    },
+    "array_0025": {
+      "path": [
+        "observations",
+        "agent_1"
+      ],
+      "shape": [
+        4,
+        120,
+        43
+      ],
+      "dtype": "float32"
+    },
+    "array_0026": {
+      "path": [
+        "observations",
+        "agent_2"
+      ],
+      "shape": [
+        4,
+        120,
+        43
+      ],
+      "dtype": "float32"
+    },
+    "array_0027": {
+      "path": [
+        "observations",
+        "agent_3"
+      ],
+      "shape": [
+        4,
+        120,
+        43
+      ],
+      "dtype": "float32"
+    },
+    "array_0028": {
+      "path": [
+        "observations",
+        "agent_4"
+      ],
+      "shape": [
+        4,
+        120,
+        43
+      ],
+      "dtype": "float32"
+    },
+    "array_0029": {
+      "path": [
+        "observations",
+        "agent_5"
+      ],
+      "shape": [
+        4,
+        120,
+        43
+      ],
+      "dtype": "float32"
+    },
+    "array_0030": {
+      "path": [
+        "observations",
+        "own_navigation",
+        "agent_0"
+      ],
+      "shape": [
+        4,
+        120,
+        5
+      ],
+      "dtype": "float32"
+    },
+    "array_0031": {
+      "path": [
+        "observations",
+        "own_navigation",
+        "agent_1"
+      ],
+      "shape": [
+        4,
+        120,
+        5
+      ],
+      "dtype": "float32"
+    },
+    "array_0032": {
+      "path": [
+        "observations",
+        "own_navigation",
+        "agent_2"
+      ],
+      "shape": [
+        4,
+        120,
+        5
+      ],
+      "dtype": "float32"
+    },
+    "array_0033": {
+      "path": [
+        "observations",
+        "own_navigation",
+        "agent_3"
+      ],
+      "shape": [
+        4,
+        120,
+        5
+      ],
+      "dtype": "float32"
+    },
+    "array_0034": {
+      "path": [
+        "observations",
+        "own_navigation",
+        "agent_4"
+      ],
+      "shape": [
+        4,
+        120,
+        5
+      ],
+      "dtype": "float32"
+    },
+    "array_0035": {
+      "path": [
+        "observations",
+        "own_navigation",
+        "agent_5"
+      ],
+      "shape": [
+        4,
+        120,
+        5
+      ],
+      "dtype": "float32"
+    },
+    "array_0036": {
+      "path": [
+        "observations",
+        "world_state"
+      ],
+      "shape": [
+        4,
+        120,
+        258
+      ],
+      "dtype": "float32"
+    },
+    "array_0037": {
+      "path": [
+        "return"
+      ],
+      "shape": [
+        4
+      ],
+      "dtype": "float32"
+    },
+    "array_0038": {
+      "path": [
+        "rewards_by_agent"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "float32"
+    },
+    "array_0039": {
+      "path": [
+        "state",
+        "done"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "bool"
+    },
+    "array_0040": {
+      "path": [
+        "state",
+        "ep_done"
+      ],
+      "shape": [
+        4,
+        120
+      ],
+      "dtype": "bool"
+    },
+    "array_0041": {
+      "path": [
+        "state",
+        "goal_reached"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "bool"
+    },
+    "array_0042": {
+      "path": [
+        "state",
+        "move_term"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "bool"
+    },
+    "array_0043": {
+      "path": [
+        "state",
+        "pos"
+      ],
+      "shape": [
+        4,
+        120,
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "array_0044": {
+      "path": [
+        "state",
+        "rew_lambda"
+      ],
+      "shape": [
+        4,
+        120
+      ],
+      "dtype": "float32"
+    },
+    "array_0045": {
+      "path": [
+        "state",
+        "step"
+      ],
+      "shape": [
+        4,
+        120
+      ],
+      "dtype": "int32"
+    },
+    "array_0046": {
+      "path": [
+        "state",
+        "term"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "bool"
+    },
+    "array_0047": {
+      "path": [
+        "state",
+        "theta"
+      ],
+      "shape": [
+        4,
+        120,
+        6
+      ],
+      "dtype": "float32"
+    },
+    "array_0048": {
+      "path": [
+        "state",
+        "vel"
+      ],
+      "shape": [
+        4,
+        120,
+        6,
+        2
+      ],
+      "dtype": "float32"
+    },
+    "array_0049": {
+      "path": [
+        "step_key"
+      ],
+      "shape": [
+        4,
+        120,
+        2
+      ],
+      "dtype": "uint32"
+    },
+    "array_0050": {
+      "path": [
+        "team_reward"
+      ],
+      "shape": [
+        4,
+        120
+      ],
+      "dtype": "float32"
+    },
+    "array_0051": {
+      "path": [
+        "valid_transition"
+      ],
+      "shape": [
+        4,
+        120
+      ],
+      "dtype": "bool"
+    }
+  },
+  "padding": "valid_transition=False denotes terminal padding; padded rewards do not enter return",
+  "wall_seconds": 0.18791941100062104,
+  "cpu_seconds": 0.36888542199999996,
+  "max_rss_bytes": 507154432,
+  "files": {
+    "trace.npz": "14534d0e67d9661ba4a777f0057c11f6b2ce64418996eef43be56c94e177fff1",
+    "meta.json": "0428d568ab2ab40faed4a80814a470babfc4fa937ebcf02ccd83ef8f1191d4ec"
+  }
+}

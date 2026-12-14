@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brasier"
+version = "0.1.0"
+description = "A JAX multi-agent benchmark for drone-assisted wildfire monitoring and response"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["jax>=0.4.30", "flax>=0.8", "numpy>=1.26", "scipy>=1.11", "pillow>=10", "imageio>=2.31"]
+keywords = ["multi-agent", "reinforcement-learning", "wildfire", "jax", "benchmark"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Repository = "https://anonymous.4open.science/r/BRASIER-BD54/"
+
+[project.optional-dependencies]
+jaxmarl = ["jaxmarl>=0.2.0"]
+test = ["pytest>=8"]
+
+[project.scripts]
+brasier-demo = "brasier.demo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

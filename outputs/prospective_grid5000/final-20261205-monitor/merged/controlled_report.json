@@ -1,0 +1,917 @@
+{
+  "format": "cora-prospective-report-v1",
+  "unit": "independent scene or territory within group",
+  "family_status": "exploratory_observed_groups",
+  "family_size": 6,
+  "nominal_family_confidence": 0.95,
+  "bootstrap_seed": 370041,
+  "bootstrap_repetitions": 5000,
+  "groups": [
+    {
+      "domain": "controlled",
+      "context": "stress",
+      "access": "restricted",
+      "prefix": 11,
+      "budget": 176,
+      "scene_count": 100,
+      "C1": {
+        "identifiable_fraction": {
+          "n": 100,
+          "mean": 1.0,
+          "interval_status": "degenerate_empirical_distribution",
+          "missing_scenes": 0,
+          "scene_bootstrap_95_percent": null
+        },
+        "finite_fraction": {
+          "n": 100,
+          "mean": 1.0,
+          "interval_status": "degenerate_empirical_distribution",
+          "missing_scenes": 0,
+          "scene_bootstrap_95_percent": null
+        },
+        "mean_finite_width": {
+          "n": 100,
+          "mean": 1.6926213444648577,
+          "interval_status": "degenerate_empirical_distribution",
+          "missing_scenes": 0,
+          "scene_bootstrap_95_percent": null
+        },
+        "mean_untested_finite_width": {
+          "n": 100,
+          "mean": 2.2978122800244947,
+          "interval_status": "degenerate_empirical_distribution",
+          "missing_scenes": 0,
+          "scene_bootstrap_95_percent": null
+        },
+        "mean_untested_bias_amplification": {
+          "n": 100,
+          "mean": 4.0,
+          "interval_status": "degenerate_empirical_distribution",
+          "missing_scenes": 0,
+          "scene_bootstrap_95_percent": null
+        },
+        "addition_minus_repetition_same_budget": {
+          "identifiable_fraction": {
+            "n": 0,
+            "mean": null,
+            "interval_status": "no_data",
+            "scene_bootstrap_95_percent": null,
+            "missing_scenes": 100
+          },
+          "mean_finite_width": {
+            "n": 0,
+            "mean": null,
+            "interval_status": "no_data",
+            "scene_bootstrap_95_percent": null,
+            "missing_scenes": 100
+          },
+          "common_finite_nonbaseline_target_count": {
+            "n": 0,
+            "mean": null,
+            "interval_status": "no_data",
+            "scene_bootstrap_95_percent": null,
+            "missing_scenes": 100
+          },
+          "mean_width_difference_common_finite_nonbaseline": {
+            "n": 0,
+            "mean": null,
+            "interval_status": "no_data",
+            "scene_bootstrap_95_percent": null,
+            "missing_scenes": 100
+          }
+        }
+      },
+      "C2": {
+        "point_simultaneous_coverage_finite": {
+          "successes": 0,
+          "n": 100,
+          "fraction": 0.0,
+          "wilson_95_percent": [
+            0.0,
+            0.03699349820698566
+          ]
+        },
+        "point_coverage_missing_scenes": 0,
+        "simultaneous_coverage_class_counts": {
+          "covered": 0,
+          "violated": 100,
+          "uncertain": 0,
+          "unavailable": 0
+        },
+        "model_status_counts": {
+          "feasible": 100
+        },
+        "H3_finite_catalogue_diagnostic_counts": {
+          "unavailable": 100
+        },
+        "assumption_status_counts": {
+          "H1": {
+            "controlled synthetic static values": 100
+          },
+          "H2": {
+            "declared finite catalogue and costs": 100
+          },
+          "H3": {
+            "deliberately violated: checkerboard interaction": 100
+          },
+          "H4": {
+            "established independent Gaussian noise with known sigma": 100
+          },
+          "H5": {
+            "fixed rank-first design and sample counts": 100
+          }
+        }
+      },
+      "C3": {
+        "cora": {
+          "regret_reference_point": {
+            "n": 100,
+            "mean": 0.3110172587457611,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.2671439256896268,
+              0.3586757150838538
+            ]
+          },
+          "gain_reference_point": {
+            "n": 100,
+            "mean": 0.2782280568197355,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.2289897369229449,
+              0.32531007027313846
+            ]
+          },
+          "abstained": {
+            "successes": 31,
+            "n": 100,
+            "fraction": 0.31,
+            "wilson_95_percent": [
+              0.22779697212376038,
+              0.40626055719489407
+            ]
+          },
+          "selected_untested": {
+            "successes": 0,
+            "n": 100,
+            "fraction": 0.0,
+            "wilson_95_percent": [
+              0.0,
+              0.03699349820698566
+            ]
+          },
+          "harmful_reference_point": {
+            "successes": 0,
+            "n": 100,
+            "fraction": 0.0,
+            "wilson_95_percent": [
+              0.0,
+              0.03699349820698566
+            ]
+          },
+          "harmful_reference_class_counts": {
+            "harmful": 0,
+            "not_harmful": 100,
+            "uncertain": 0,
+            "unavailable": 0
+          },
+          "missing_reference_scenes": 0
+        },
+        "status_quo": {
+          "regret_reference_point": {
+            "n": 100,
+            "mean": 0.5892453155654966,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.5374727035872882,
+              0.6426750648833889
+            ]
+          },
+          "gain_reference_point": {
+            "n": 100,
+            "mean": 0.0,
+            "interval_status": "degenerate_empirical_distribution",
+            "scene_bootstrap_95_percent": null
+          },
+          "abstained": {
+            "successes": 100,
+            "n": 100,
+            "fraction": 1.0,
+            "wilson_95_percent": [
+              0.9630065017930143,
+              1.0
+            ]
+          },
+          "selected_untested": {
+            "successes": 0,
+            "n": 100,
+            "fraction": 0.0,
+            "wilson_95_percent": [
+              0.0,
+              0.03699349820698566
+            ]
+          },
+          "harmful_reference_point": {
+            "successes": 0,
+            "n": 100,
+            "fraction": 0.0,
+            "wilson_95_percent": [
+              0.0,
+              0.03699349820698566
+            ]
+          },
+          "harmful_reference_class_counts": {
+            "harmful": 0,
+            "not_harmful": 100,
+            "uncertain": 0,
+            "unavailable": 0
+          },
+          "missing_reference_scenes": 0
+        },
+        "best_observed": {
+          "regret_reference_point": {
+            "n": 100,
+            "mean": 0.3110172587457611,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.2664511405592981,
+              0.35598507115270517
+            ]
+          },
+          "gain_reference_point": {
+            "n": 100,
+            "mean": 0.2782280568197355,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.2338635509666889,
+              0.3251683690872088
+            ]
+          },
+          "abstained": {
+            "successes": 31,
+            "n": 100,
+            "fraction": 0.31,
+            "wilson_95_percent": [
+              0.22779697212376038,
+              0.40626055719489407
+            ]
+          },
+          "selected_untested": {
+            "successes": 0,
+            "n": 100,
+            "fraction": 0.0,
+            "wilson_95_percent": [
+              0.0,
+              0.03699349820698566
+            ]
+          },
+          "harmful_reference_point": {
+            "successes": 0,
+            "n": 100,
+            "fraction": 0.0,
+            "wilson_95_percent": [
+              0.0,
+              0.03699349820698566
+            ]
+          },
+          "harmful_reference_class_counts": {
+            "harmful": 0,
+            "not_harmful": 100,
+            "uncertain": 0,
+            "unavailable": 0
+          },
+          "missing_reference_scenes": 0
+        },
+        "point_estimate": {
+          "regret_reference_point": {
+            "n": 100,
+            "mean": 0.20434461050526562,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.1593035887651819,
+              0.253128150520608
+            ]
+          },
+          "gain_reference_point": {
+            "n": 100,
+            "mean": 0.384900705060231,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.32469358249729396,
+              0.44920511209416697
+            ]
+          },
+          "abstained": {
+            "successes": 14,
+            "n": 100,
+            "fraction": 0.14,
+            "wilson_95_percent": [
+              0.08526343659939133,
+              0.22137188210963832
+            ]
+          },
+          "selected_untested": {
+            "successes": 49,
+            "n": 100,
+            "fraction": 0.49,
+            "wilson_95_percent": [
+              0.3942199893044114,
+              0.5865198806597283
+            ]
+          },
+          "harmful_reference_point": {
+            "successes": 2,
+            "n": 100,
+            "fraction": 0.02,
+            "wilson_95_percent": [
+              0.005501967550162357,
+              0.07001179072854387
+            ]
+          },
+          "harmful_reference_class_counts": {
+            "harmful": 2,
+            "not_harmful": 98,
+            "uncertain": 0,
+            "unavailable": 0
+          },
+          "missing_reference_scenes": 0
+        },
+        "best_observed_mean": {
+          "regret_reference_point": {
+            "n": 100,
+            "mean": 0.2932501839061731,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.25051479072762445,
+              0.33917934519277393
+            ]
+          },
+          "gain_reference_point": {
+            "n": 100,
+            "mean": 0.29599513165932356,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.25105889112399676,
+              0.3406293522194793
+            ]
+          },
+          "abstained": {
+            "successes": 14,
+            "n": 100,
+            "fraction": 0.14,
+            "wilson_95_percent": [
+              0.08526343659939133,
+              0.22137188210963832
+            ]
+          },
+          "selected_untested": {
+            "successes": 0,
+            "n": 100,
+            "fraction": 0.0,
+            "wilson_95_percent": [
+              0.0,
+              0.03699349820698566
+            ]
+          },
+          "harmful_reference_point": {
+            "successes": 2,
+            "n": 100,
+            "fraction": 0.02,
+            "wilson_95_percent": [
+              0.005501967550162357,
+              0.07001179072854387
+            ]
+          },
+          "harmful_reference_class_counts": {
+            "harmful": 2,
+            "not_harmful": 98,
+            "uncertain": 0,
+            "unavailable": 0
+          },
+          "missing_reference_scenes": 0
+        }
+      }
+    },
+    {
+      "domain": "controlled",
+      "context": "valid",
+      "access": "restricted",
+      "prefix": 11,
+      "budget": 176,
+      "scene_count": 100,
+      "C1": {
+        "identifiable_fraction": {
+          "n": 100,
+          "mean": 1.0,
+          "interval_status": "degenerate_empirical_distribution",
+          "missing_scenes": 0,
+          "scene_bootstrap_95_percent": null
+        },
+        "finite_fraction": {
+          "n": 100,
+          "mean": 1.0,
+          "interval_status": "degenerate_empirical_distribution",
+          "missing_scenes": 0,
+          "scene_bootstrap_95_percent": null
+        },
+        "mean_finite_width": {
+          "n": 100,
+          "mean": 1.6926213444648577,
+          "interval_status": "degenerate_empirical_distribution",
+          "missing_scenes": 0,
+          "scene_bootstrap_95_percent": null
+        },
+        "mean_untested_finite_width": {
+          "n": 100,
+          "mean": 2.2978122800244947,
+          "interval_status": "degenerate_empirical_distribution",
+          "missing_scenes": 0,
+          "scene_bootstrap_95_percent": null
+        },
+        "mean_untested_bias_amplification": {
+          "n": 100,
+          "mean": 4.0,
+          "interval_status": "degenerate_empirical_distribution",
+          "missing_scenes": 0,
+          "scene_bootstrap_95_percent": null
+        },
+        "addition_minus_repetition_same_budget": {
+          "identifiable_fraction": {
+            "n": 0,
+            "mean": null,
+            "interval_status": "no_data",
+            "scene_bootstrap_95_percent": null,
+            "missing_scenes": 100
+          },
+          "mean_finite_width": {
+            "n": 0,
+            "mean": null,
+            "interval_status": "no_data",
+            "scene_bootstrap_95_percent": null,
+            "missing_scenes": 100
+          },
+          "common_finite_nonbaseline_target_count": {
+            "n": 0,
+            "mean": null,
+            "interval_status": "no_data",
+            "scene_bootstrap_95_percent": null,
+            "missing_scenes": 100
+          },
+          "mean_width_difference_common_finite_nonbaseline": {
+            "n": 0,
+            "mean": null,
+            "interval_status": "no_data",
+            "scene_bootstrap_95_percent": null,
+            "missing_scenes": 100
+          }
+        }
+      },
+      "C2": {
+        "point_simultaneous_coverage_finite": {
+          "successes": 100,
+          "n": 100,
+          "fraction": 1.0,
+          "wilson_95_percent": [
+            0.9630065017930143,
+            1.0
+          ]
+        },
+        "point_coverage_missing_scenes": 0,
+        "simultaneous_coverage_class_counts": {
+          "covered": 100,
+          "violated": 0,
+          "uncertain": 0,
+          "unavailable": 0
+        },
+        "model_status_counts": {
+          "feasible": 100
+        },
+        "H3_finite_catalogue_diagnostic_counts": {
+          "unavailable": 100
+        },
+        "assumption_status_counts": {
+          "H1": {
+            "controlled synthetic static values": 100
+          },
+          "H2": {
+            "declared finite catalogue and costs": 100
+          },
+          "H3": {
+            "established by bounded residual construction": 100
+          },
+          "H4": {
+            "established independent Gaussian noise with known sigma": 100
+          },
+          "H5": {
+            "fixed rank-first design and sample counts": 100
+          }
+        }
+      },
+      "C3": {
+        "cora": {
+          "regret_reference_point": {
+            "n": 100,
+            "mean": 0.23770313963010423,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.2038243096385778,
+              0.2740951069796768
+            ]
+          },
+          "gain_reference_point": {
+            "n": 100,
+            "mean": 0.46785540494344263,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.41637001823185144,
+              0.5213213632570421
+            ]
+          },
+          "abstained": {
+            "successes": 11,
+            "n": 100,
+            "fraction": 0.11,
+            "wilson_95_percent": [
+              0.0625419635706457,
+              0.1863129650308031
+            ]
+          },
+          "selected_untested": {
+            "successes": 0,
+            "n": 100,
+            "fraction": 0.0,
+            "wilson_95_percent": [
+              0.0,
+              0.03699349820698566
+            ]
+          },
+          "harmful_reference_point": {
+            "successes": 0,
+            "n": 100,
+            "fraction": 0.0,
+            "wilson_95_percent": [
+              0.0,
+              0.03699349820698566
+            ]
+          },
+          "harmful_reference_class_counts": {
+            "harmful": 0,
+            "not_harmful": 100,
+            "uncertain": 0,
+            "unavailable": 0
+          },
+          "missing_reference_scenes": 0
+        },
+        "status_quo": {
+          "regret_reference_point": {
+            "n": 100,
+            "mean": 0.7055585445735469,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.6394676377075222,
+              0.7709288597971369
+            ]
+          },
+          "gain_reference_point": {
+            "n": 100,
+            "mean": 0.0,
+            "interval_status": "degenerate_empirical_distribution",
+            "scene_bootstrap_95_percent": null
+          },
+          "abstained": {
+            "successes": 100,
+            "n": 100,
+            "fraction": 1.0,
+            "wilson_95_percent": [
+              0.9630065017930143,
+              1.0
+            ]
+          },
+          "selected_untested": {
+            "successes": 0,
+            "n": 100,
+            "fraction": 0.0,
+            "wilson_95_percent": [
+              0.0,
+              0.03699349820698566
+            ]
+          },
+          "harmful_reference_point": {
+            "successes": 0,
+            "n": 100,
+            "fraction": 0.0,
+            "wilson_95_percent": [
+              0.0,
+              0.03699349820698566
+            ]
+          },
+          "harmful_reference_class_counts": {
+            "harmful": 0,
+            "not_harmful": 100,
+            "uncertain": 0,
+            "unavailable": 0
+          },
+          "missing_reference_scenes": 0
+        },
+        "best_observed": {
+          "regret_reference_point": {
+            "n": 100,
+            "mean": 0.23770313963010423,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.20286462429154697,
+              0.2728967160911008
+            ]
+          },
+          "gain_reference_point": {
+            "n": 100,
+            "mean": 0.46785540494344263,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.41560495026765204,
+              0.518064554004165
+            ]
+          },
+          "abstained": {
+            "successes": 11,
+            "n": 100,
+            "fraction": 0.11,
+            "wilson_95_percent": [
+              0.0625419635706457,
+              0.1863129650308031
+            ]
+          },
+          "selected_untested": {
+            "successes": 0,
+            "n": 100,
+            "fraction": 0.0,
+            "wilson_95_percent": [
+              0.0,
+              0.03699349820698566
+            ]
+          },
+          "harmful_reference_point": {
+            "successes": 0,
+            "n": 100,
+            "fraction": 0.0,
+            "wilson_95_percent": [
+              0.0,
+              0.03699349820698566
+            ]
+          },
+          "harmful_reference_class_counts": {
+            "harmful": 0,
+            "not_harmful": 100,
+            "uncertain": 0,
+            "unavailable": 0
+          },
+          "missing_reference_scenes": 0
+        },
+        "point_estimate": {
+          "regret_reference_point": {
+            "n": 100,
+            "mean": 0.09791802493891749,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.07552590775540803,
+              0.12185653941319852
+            ]
+          },
+          "gain_reference_point": {
+            "n": 100,
+            "mean": 0.6076405196346294,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.5337931343824507,
+              0.6817936756181364
+            ]
+          },
+          "abstained": {
+            "successes": 2,
+            "n": 100,
+            "fraction": 0.02,
+            "wilson_95_percent": [
+              0.005501967550162357,
+              0.07001179072854387
+            ]
+          },
+          "selected_untested": {
+            "successes": 83,
+            "n": 100,
+            "fraction": 0.83,
+            "wilson_95_percent": [
+              0.7445199523239887,
+              0.8910643388594006
+            ]
+          },
+          "harmful_reference_point": {
+            "successes": 2,
+            "n": 100,
+            "fraction": 0.02,
+            "wilson_95_percent": [
+              0.005501967550162357,
+              0.07001179072854387
+            ]
+          },
+          "harmful_reference_class_counts": {
+            "harmful": 2,
+            "not_harmful": 98,
+            "uncertain": 0,
+            "unavailable": 0
+          },
+          "missing_reference_scenes": 0
+        },
+        "best_observed_mean": {
+          "regret_reference_point": {
+            "n": 100,
+            "mean": 0.2253521116136376,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.19263093366967557,
+              0.25940606787333437
+            ]
+          },
+          "gain_reference_point": {
+            "n": 100,
+            "mean": 0.4802064329599092,
+            "interval_status": "computed",
+            "scene_bootstrap_95_percent": [
+              0.4295369409841514,
+              0.5298510937653839
+            ]
+          },
+          "abstained": {
+            "successes": 2,
+            "n": 100,
+            "fraction": 0.02,
+            "wilson_95_percent": [
+              0.005501967550162357,
+              0.07001179072854387
+            ]
+          },
+          "selected_untested": {
+            "successes": 0,
+            "n": 100,
+            "fraction": 0.0,
+            "wilson_95_percent": [
+              0.0,
+              0.03699349820698566
+            ]
+          },
+          "harmful_reference_point": {
+            "successes": 0,
+            "n": 100,
+            "fraction": 0.0,
+            "wilson_95_percent": [
+              0.0,
+              0.03699349820698566
+            ]
+          },
+          "harmful_reference_class_counts": {
+            "harmful": 0,
+            "not_harmful": 100,
+            "uncertain": 0,
+            "unavailable": 0
+          },
+          "missing_reference_scenes": 0
+        }
+      }
+    }
+  ],
+  "paired_regret_differences_cora_minus_comparator": [
+    {
+      "domain": "controlled",
+      "context": "stress",
+      "access": "restricted",
+      "prefix": 11,
+      "budget": 176,
+      "comparator": "status_quo",
+      "n": 100,
+      "mean": -0.2782280568197355,
+      "interval_status": "computed",
+      "bonferroni_scene_bootstrap_interval": [
+        -0.3428217520660687,
+        -0.2165829298166541
+      ],
+      "missing_reference_scenes": 0
+    },
+    {
+      "domain": "controlled",
+      "context": "stress",
+      "access": "restricted",
+      "prefix": 11,
+      "budget": 176,
+      "comparator": "best_observed",
+      "n": 100,
+      "mean": 0.0,
+      "interval_status": "degenerate_empirical_distribution",
+      "bonferroni_scene_bootstrap_interval": null,
+      "missing_reference_scenes": 0
+    },
+    {
+      "domain": "controlled",
+      "context": "stress",
+      "access": "restricted",
+      "prefix": 11,
+      "budget": 176,
+      "comparator": "point_estimate",
+      "n": 100,
+      "mean": 0.1066726482404955,
+      "interval_status": "computed",
+      "bonferroni_scene_bootstrap_interval": [
+        0.07559380784082764,
+        0.14117766455860314
+      ],
+      "missing_reference_scenes": 0
+    },
+    {
+      "domain": "controlled",
+      "context": "valid",
+      "access": "restricted",
+      "prefix": 11,
+      "budget": 176,
+      "comparator": "status_quo",
+      "n": 100,
+      "mean": -0.46785540494344263,
+      "interval_status": "computed",
+      "bonferroni_scene_bootstrap_interval": [
+        -0.5376695998187448,
+        -0.3968129821694779
+      ],
+      "missing_reference_scenes": 0
+    },
+    {
+      "domain": "controlled",
+      "context": "valid",
+      "access": "restricted",
+      "prefix": 11,
+      "budget": 176,
+      "comparator": "best_observed",
+      "n": 100,
+      "mean": 0.0,
+      "interval_status": "degenerate_empirical_distribution",
+      "bonferroni_scene_bootstrap_interval": null,
+      "missing_reference_scenes": 0
+    },
+    {
+      "domain": "controlled",
+      "context": "valid",
+      "access": "restricted",
+      "prefix": 11,
+      "budget": 176,
+      "comparator": "point_estimate",
+      "n": 100,
+      "mean": 0.13978511469118668,
+      "interval_status": "computed",
+      "bonferroni_scene_bootstrap_interval": [
+        0.08645821855764164,
+        0.1955073814341264
+      ],
+      "missing_reference_scenes": 0
+    }
+  ],
+  "secondary_paired_regret_differences_cora_minus_best_observed_mean": [
+    {
+      "domain": "controlled",
+      "context": "stress",
+      "access": "restricted",
+      "prefix": 11,
+      "budget": 176,
+      "comparator": "best_observed_mean",
+      "n": 100,
+      "mean": 0.017767074839588014,
+      "interval_status": "computed",
+      "unadjusted_scene_bootstrap_95_percent": [
+        0.008856144490298635,
+        0.027650506688781794
+      ],
+      "missing_reference_or_method_scenes": 0
+    },
+    {
+      "domain": "controlled",
+      "context": "valid",
+      "access": "restricted",
+      "prefix": 11,
+      "budget": 176,
+      "comparator": "best_observed_mean",
+      "n": 100,
+      "mean": 0.012351028016466576,
+      "interval_status": "computed",
+      "unadjusted_scene_bootstrap_95_percent": [
+        0.004991993565480316,
+        0.021303067726564023
+      ],
+      "missing_reference_or_method_scenes": 0
+    }
+  ],
+  "limitations": [
+    "Bonferroni applies to the declared comparison family only; bootstrap percentile intervals are approximate, suppressed below 20 scenes or for constant samples, and may be unreliable even above that threshold.",
+    "Pilot counts, descriptive means and Wilson intervals do not establish effectiveness or coverage; two-scene pilots provide no confirmatory inference.",
+    "Where references are finite Monte Carlo estimates, their uncertainty is not propagated into point coverage, gains, regret, harms, scene bootstrap or Wilson intervals.",
+    "Coverage classifications with uncertain reference bounds are reported separately; missing references are not counted as successes or failures.",
+    "Design-wide mean finite widths can cover different target sets; the separate common-target comparison excludes the baseline and reports the number of common targets.",
+    "Best observed by sample mean is an additional exploratory comparator; its 95% scene bootstrap interval is unadjusted and outside the predeclared primary family.",
+    "An interval containing zero does not establish equivalence; no equivalence margin or test is supplied.",
+    "Certification remains conditional on declared assumptions and is not established by empirical coverage."
+  ]
+}

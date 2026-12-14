@@ -1,5 +1,7 @@
 # New prospective CORA campaign
 
+> Historical campaign numbering differs from the later article. See the [claim mapping](README.md#historical-claim-numbering).
+
 This campaign is distinct from historical campaigns. Both domains use the same
 reconstruction and decision functions in `src/cora/reconfiguration/prospective.py`.
 Archived BRASIER traces are not used as observations in this campaign.
@@ -93,9 +95,9 @@ constitute a completed scientific campaign. Runtimes include reference
 generation, whose episode counts are accounted for separately.
 
 The final campaign of December 5, 2026 and its automatic monitoring are
-described in the [Grid'5000 guide](prospective_grid5000_followup.md). All nine
+described in the Grid'5000 guide (not included: `prospective_grid5000_followup.md`). All nine
 batches are complete and verified; results and limitations are detailed in the
-[final report](prospective_final_audit_20261205.md).
+final report (not included: `prospective_final_audit_20261205.md`).
 
 A controlled numerical study is kept separately in `controlled_results.json`
 and `controlled_report.json`. It compares worlds whose residual is constructed
@@ -108,7 +110,7 @@ future scenes.
 
 ## Third environment
 
-An independent, exploratory [SMAX extension](prospective_smax_extension.md)
+An independent, exploratory SMAX extension (not included: `prospective_smax_extension.md`)
 was later frozen and run with the same CORA selector. Its four comparisons are
 later than and separate from the eight primary JaxNav–BRASIER comparisons; its
 limitations include an assumed structural bound and the absence of intermediate

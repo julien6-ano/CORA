@@ -1,0 +1,8 @@
+{
+  "source": "https://github.com/fiezt/Transductive-Linear-Bandit-Code",
+  "revision": "19e51b9b1c7f7b2afdbe63a56647350ce9ca460d",
+  "file": "RAGE.py",
+  "sha256": "4d361f5eb53162d07cf191507ed6a5858bb57bfbd281f9319e17b89f3b5a816c",
+  "license": "MIT; see RAGE_LICENSE",
+  "reuse": "optimal_allocation and rounding only; constructor and simulator algorithm never called"
+}

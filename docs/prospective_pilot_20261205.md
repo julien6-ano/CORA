@@ -1,5 +1,7 @@
 # CORA prospective pilot of December 5, 2026
 
+> Historical campaign numbering differs from the later article. See the [claim mapping](README.md#historical-claim-numbering).
+
 This pilot checks integration and resources; it does not support a confirmatory
 conclusion. It contains two scenes or territories per context and both access
 conditions, for 16 simulator analyses. The same two scenes are used in paired
@@ -151,8 +153,8 @@ the configuration fingerprint is
 The report is identified by
 `9c065229f73e3342b87c424fb1d0370d6ee0305db1c1496804c01d41e722a488`.
 
-The [detailed results](../outputs/prospective_grid5000/cora-prospective-pilot64-20261205-a/remote/output/results.json),
-[C1–C3 report](../outputs/prospective_grid5000/cora-prospective-pilot64-20261205-a/remote/output/report.json),
-[manifest](../outputs/prospective_grid5000/cora-prospective-pilot64-20261205-a/remote/output/manifest.json),
-and [retrieval verification](../outputs/prospective_grid5000/cora-prospective-pilot64-20261205-a/retrieval-verification.json)
+The detailed results (not included: `../outputs/prospective_grid5000/cora-prospective-pilot64-20261205-a/remote/output/results.json`),
+C1–C3 report (not included: `../outputs/prospective_grid5000/cora-prospective-pilot64-20261205-a/remote/output/report.json`),
+manifest (not included: `../outputs/prospective_grid5000/cora-prospective-pilot64-20261205-a/remote/output/manifest.json`),
+and retrieval verification (not included: `../outputs/prospective_grid5000/cora-prospective-pilot64-20261205-a/retrieval-verification.json`)
 preserve the exact values and their provenance.

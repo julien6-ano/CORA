@@ -1,5 +1,7 @@
 # In-depth evaluation of CORA claims — log
 
+> Historical campaign numbering differs from the later article. See the [claim mapping](README.md#historical-claim-numbering).
+
 Status: **analyses and pilots completed; confirmatory BRASIER campaign not run**. This document distinguishes completed independent results from development work. It does not replace the protocols or raw data.
 
 ## Bounds and controls

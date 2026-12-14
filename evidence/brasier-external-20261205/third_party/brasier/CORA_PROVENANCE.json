@@ -1,0 +1,24 @@
+{
+  "role": "private execution dependency snapshot",
+  "source": "archived BRASIER 0.1.0 package; source captured at import, not retroactive historical execution provenance",
+  "license_in_source": "not specified; no new public distribution authorization asserted",
+  "files": {
+    "README.md": "7e88ebab4ee43e045d6ec12991ef7d9ec8e42669cc54fd6b1fd05856192559bb",
+    "pyproject.toml": "681484059c24407c739e901c17f80e98de53147b925816f0f7abcc6584e0fb97",
+    "src/brasier/terrain.py": "4240aaa8bee5c3b3297659c9df5da5001295a481036e0f09bc51cd0ff827659a",
+    "src/brasier/env.py": "a69bb6913118c6061978c3701844e3b1907998a8bb61f49c8c818b23d30e096d",
+    "src/brasier/organization.py": "7a08a27442cb0ad0575c9bece4a53c687c3e629cdf76a96859658c622577b3fc",
+    "src/brasier/cora_crn.py": "99866aa22dea53191e07e9d8ce7602f9eb391cd8e976e1800afeb3b0ea2e277a",
+    "src/brasier/cora_bridge.py": "87dc003cdd28bf343f6b2ca33cd86d972074e24a9fbc5b939773d6743a93f7bf",
+    "src/brasier/mapgen.py": "c4c22d6f29646d904326a8ecfee2bf406f4680e1e75e9e490ffc89ec7f0cc973",
+    "src/brasier/demo.py": "ce97e6f7e0166279b7e96b22862336aa84a8831bc86dedf7a09506d6d4b9d5aa",
+    "src/brasier/__init__.py": "39e4d5eb75ec5cc09a1e90ef1cb7dc1ca0a116c6c907752ce10bdbc70c5c5425",
+    "src/brasier/_compat.py": "235e8fefe39b39c4860d89e339c11b21da0dc2490923a8e03606e20827f3d8da",
+    "src/brasier/policies.py": "67d05b900014715ee194cd3465a4d92d66a6fa795a047af256245eb519a2a18a",
+    "src/brasier/cora_analysis.py": "9751a806273cd40aef3f61f5a158050d9675fb37874d0ad812759c8f835f1e64",
+    "src/brasier/render/sprites.py": "24333465ce04a3c1b4e37a91b73168df80ad45759a7a7db5effed5adbc8c6433",
+    "src/brasier/render/font.py": "d09062efb07d82683e17bbebe7cb5655ed1802f851b7ca9590132d15dbd9c3f4",
+    "src/brasier/render/__init__.py": "88f84a6d0585f83e153f66bce2339f92db7779671a97aadb78769c18a1e0b6cd",
+    "src/brasier/render/renderer.py": "d4187d66306a5711553a254c10a0e1a0f60fbffa81e6aa7429f25e595e079b90"
+  }
+}
