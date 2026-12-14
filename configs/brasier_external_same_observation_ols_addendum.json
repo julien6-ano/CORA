@@ -1,0 +1,39 @@
+{
+  "stage": "after submission, before inspecting final data",
+  "created_utc": "2026-12-05T19:34:21.795751+00:00",
+  "primary_protocol_sha256": "8786d9ef5c202e506e1f857530ca76ec8bd527f89310436bd8e8d5c78b3d65fb",
+  "sources_sha256": {
+    "scripts/analyze_brasier_common_observation_ols.py": "b03d6ba6c1a43f27117f1c9942b0597ffbd4ef9542011b802284beb0c526fff2",
+    "tests/test_brasier_common_observation_ols.py": "0cfce8449daafc529b3054e2e9c50bd531fd2a4dcf49fc7ff594fcc7b1eb0aca"
+  },
+  "scope": "secondary exploratory same-observation control; no RAGE acquisition or stopping rule",
+  "design": {
+    "contexts": [
+      "forecast_day",
+      "open_season"
+    ],
+    "territories_per_context": 40,
+    "targets": "all 36 reachable organizations",
+    "observation_experiments": 11,
+    "episodes_per_experiment": 256,
+    "budget_per_method": 2816,
+    "selectors": [
+      "conditioned",
+      "same_observation_ols"
+    ],
+    "same_observations": "first 256 paired keys for each measured organization, identical for both selectors",
+    "ols": "unregularized phase estimator on equally weighted means of CORA observations; known costs subtracted; deterministic first-argmax ties",
+    "H3": ".1 assumed, not independently calibrated",
+    "reference": "disjoint 4096 independent paired episode keys, never consulted before selection"
+  },
+  "analysis": {
+    "primary_effect": "mean paired regret CORA minus OLS; oracle cancels",
+    "reference_alpha": 0.01,
+    "reference_family": "80 territories x one paired comparison",
+    "scene_alpha": 0.04,
+    "scene_family": "two contexts x one comparator",
+    "bootstrap": "20000 percentile resamples of territories; approximate",
+    "gain_reference_family": ".01 / (80 territories x two selectors), separate from regret family",
+    "caveats": "Both families separate; no joint 99% guarantee across gains and regret. Post-submission exploratory addendum; no RAGE algorithm or safety claim."
+  }
+}

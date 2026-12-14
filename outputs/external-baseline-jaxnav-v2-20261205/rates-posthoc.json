@@ -1,0 +1,849 @@
+{
+  "scope": "post-hoc descriptive rates; Wilson 95% without multiplicity adjustment; successes only and no conditional coverage claims",
+  "groups": {
+    "isolated/restricted_12": {
+      "alieva_single_phase": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 72,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.2966919730456654,
+            0.42858471833996925
+          ]
+        },
+        "abstained": {
+          "count": 5,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.010724719651761264,
+            0.05717834040664198
+          ]
+        }
+      },
+      "best_observed": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 16,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.049840585889759974,
+            0.12598948826714396
+          ]
+        }
+      },
+      "capped_rage": {
+        "harmful": {
+          "count": 15,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.04597491718438201,
+            0.12004361023629456
+          ]
+        },
+        "untested": {
+          "count": 46,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.17709343259068805,
+            0.2930830436530359
+          ]
+        },
+        "abstained": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        }
+      },
+      "cora": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 74,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.30612608409859116,
+            0.4387737007594981
+          ]
+        },
+        "abstained": {
+          "count": 5,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.010724719651761264,
+            0.05717834040664198
+          ]
+        }
+      },
+      "point_estimate": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 74,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.30612608409859116,
+            0.4387737007594981
+          ]
+        },
+        "abstained": {
+          "count": 5,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.010724719651761264,
+            0.05717834040664198
+          ]
+        }
+      },
+      "same_data_ols": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 74,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.30612608409859116,
+            0.4387737007594981
+          ]
+        },
+        "abstained": {
+          "count": 5,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.010724719651761264,
+            0.05717834040664198
+          ]
+        }
+      },
+      "status_quo": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 200,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.9811546736227335,
+            1.0
+          ]
+        }
+      }
+    },
+    "isolated/full_100": {
+      "alieva_multiphase": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 5,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.010724719651761264,
+            0.05717834040664198
+          ]
+        }
+      },
+      "cora": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 5,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.010724719651761264,
+            0.05717834040664198
+          ]
+        }
+      },
+      "od_linbai": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 5,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.010724719651761264,
+            0.05717834040664198
+          ]
+        }
+      },
+      "sequential_halving": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 5,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.010724719651761264,
+            0.05717834040664198
+          ]
+        }
+      }
+    },
+    "isolated/full_256": {
+      "alieva_multiphase": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 5,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.010724719651761264,
+            0.05717834040664198
+          ]
+        }
+      },
+      "cora": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 5,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.010724719651761264,
+            0.05717834040664198
+          ]
+        }
+      },
+      "od_linbai": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 5,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.010724719651761264,
+            0.05717834040664198
+          ]
+        }
+      },
+      "sequential_halving": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 5,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.010724719651761264,
+            0.05717834040664198
+          ]
+        }
+      },
+      "zhu_fixed_budget": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 146,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.6645656480133157,
+            0.7867655018531416
+          ]
+        }
+      }
+    },
+    "shared/restricted_12": {
+      "alieva_single_phase": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 63,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.2546232099022851,
+            0.3823495608573036
+          ]
+        },
+        "abstained": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        }
+      },
+      "best_observed": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        }
+      },
+      "capped_rage": {
+        "harmful": {
+          "count": 1,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0008831687156009814,
+            0.02777370439789293
+          ]
+        },
+        "untested": {
+          "count": 136,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.6124810156588646,
+            0.7407346668453195
+          ]
+        },
+        "abstained": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        }
+      },
+      "cora": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        }
+      },
+      "point_estimate": {
+        "harmful": {
+          "count": 2,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0027466581335444384,
+            0.0357217617161768
+          ]
+        },
+        "untested": {
+          "count": 20,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.06567044866909588,
+            0.1494058124327174
+          ]
+        },
+        "abstained": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        }
+      },
+      "same_data_ols": {
+        "harmful": {
+          "count": 1,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0008831687156009814,
+            0.02777370439789293
+          ]
+        },
+        "untested": {
+          "count": 13,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.03837635464915299,
+            0.10801907929906895
+          ]
+        },
+        "abstained": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        }
+      },
+      "status_quo": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 200,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.9811546736227335,
+            1.0
+          ]
+        }
+      }
+    },
+    "shared/full_100": {
+      "alieva_multiphase": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        }
+      },
+      "cora": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 3,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.00511423779325831,
+            0.04316572879269026
+          ]
+        }
+      },
+      "od_linbai": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        }
+      },
+      "sequential_halving": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        }
+      }
+    },
+    "shared/full_256": {
+      "alieva_multiphase": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        }
+      },
+      "cora": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 3,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.00511423779325831,
+            0.04316572879269026
+          ]
+        }
+      },
+      "od_linbai": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        }
+      },
+      "sequential_halving": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        }
+      },
+      "zhu_fixed_budget": {
+        "harmful": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "untested": {
+          "count": 0,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.0,
+            0.018845326377266575
+          ]
+        },
+        "abstained": {
+          "count": 77,
+          "n": 200,
+          "wilson_95_unadjusted": [
+            0.32033309726923215,
+            0.45400132779753916
+          ]
+        }
+      }
+    }
+  }
+}

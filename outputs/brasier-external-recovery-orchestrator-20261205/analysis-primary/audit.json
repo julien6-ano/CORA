@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "verified_units": 80,
+  "protocol_sha256": "8786d9ef5c202e506e1f857530ca76ec8bd527f89310436bd8e8d5c78b3d65fb",
+  "seeds_unique": true,
+  "note": "Hashes, keys, shapes, supports audited; this does not prove iid noise or model bound."
+}

@@ -1,0 +1,145 @@
+{
+  "version": "jaxnav-external-baselines-v1",
+  "status": "prospective; freeze code, protocol and scene seed manifest before observation",
+  "cohort": {
+    "contexts": [
+      "isolated",
+      "shared"
+    ],
+    "scenes_per_context_target": 200,
+    "statistical_unit": "scene seed; contexts paired by scene seed",
+    "seed_policy": "New seeds disjoint from all calibration, development and previous assessment seeds; generate and freeze before any outcome is read"
+  },
+  "environment": {
+    "domain": "JaxNav",
+    "blocks": 2,
+    "controlled_return": "deterministic conditional on the scene and controller",
+    "reference": "20 physically simulated catalogue values, available only to query backend until all decisions are fixed",
+    "baseline_index": 0,
+    "graph_and_costs": "same swap_paths states and known nominal transition costs as the prior sealed JaxNav study",
+    "access_restricted": "exclude organizations (0,1) and (1,0) from experimental pool; all 20 remain deployment candidates",
+    "access_full": "all 20 organizations accessible and deployable",
+    "h3": "reuse separately calibrated and frozen context-specific eta from previous 80-scene calibration, with marginal exchangeability caveat",
+    "h4": "zero only for deterministic returns conditional on scene"
+  },
+  "restricted_budget_12": {
+    "budget": 12,
+    "methods": [
+      "cora_fixed_decision_design",
+      "best_observed_same_design",
+      "point_estimate_same_design",
+      "status_quo",
+      "same_data_ols",
+      "capped_rage",
+      "alieva_single_phase_transductive"
+    ],
+    "fixed_design": "use the previous sealed context-specific restricted decision counts, independent of new scenes",
+    "rage": {
+      "delta": 0.05,
+      "rounding_factor": 10.0,
+      "noise_proxy": 0.0,
+      "ridge_diagnostic": 0.01,
+      "known_cost_offsets": true,
+      "warning": "Incomplete phase, rank may be deficient, no fixed-confidence guarantee"
+    },
+    "alieva": "single-phase transductive exploratory adaptation, QR integer design, no published multiphase guarantee"
+  },
+  "full_budget_100": {
+    "budget": 100,
+    "methods": [
+      "cora_complete_5_repeats",
+      "od_linbai",
+      "sequential_halving",
+      "alieva_multiphase"
+    ],
+    "cora_design": "observe each of 20 organizations five times; deterministic repetitions add no new information",
+    "notes": "Record each algorithm's actual number of queries; external designs use numerical approximations and known cost handling, not a proof of their published assumptions or guarantees"
+  },
+  "analysis": {
+    "primary": {
+      "access": "restricted",
+      "budget": 12,
+      "comparisons": [
+        "cora_minus_capped_rage",
+        "cora_minus_alieva_single_phase_transductive"
+      ],
+      "contexts": [
+        "isolated",
+        "shared"
+      ],
+      "family_size": 4,
+      "interpretation": "negative regret difference favors CORA"
+    },
+    "secondary": {
+      "access": "full",
+      "budget": 100,
+      "comparisons": [
+        "cora_minus_od_linbai",
+        "cora_minus_sequential_halving",
+        "cora_minus_alieva_multiphase"
+      ],
+      "contexts": [
+        "isolated",
+        "shared"
+      ],
+      "family_size": 6
+    },
+    "per_method_metrics": [
+      "regret_to_exhaustive_oracle",
+      "net_gain_from_status_quo",
+      "selected_untested",
+      "harmful_gain",
+      "abstained",
+      "query_count",
+      "failed_or_incompatible",
+      "runtime",
+      "experimental_rank"
+    ],
+    "paired_interval": {
+      "unit": "scene",
+      "method": "percentile scene bootstrap with Bonferroni correction across each predefined family",
+      "bootstrap_repetitions": 10000,
+      "alpha": 0.05,
+      "seed": 27919001,
+      "note": "Approximate interval; degenerate empirical paired differences give no inference or equivalence claim. Conditional on the fixed calibration set."
+    },
+    "harmful_threshold": -1e-08,
+    "tie_threshold": 1e-10,
+    "report_all_failures": true,
+    "exploratory_analyses_are_labeled": true,
+    "secondary_256": {
+      "access": "full",
+      "budget": 256,
+      "comparisons": [
+        "cora_minus_od_linbai",
+        "cora_minus_sequential_halving",
+        "cora_minus_alieva_multiphase",
+        "cora_minus_zhu_fixed_budget"
+      ],
+      "contexts": [
+        "isolated",
+        "shared"
+      ],
+      "family_size": 8
+    }
+  },
+  "integrity": {
+    "source_and_configuration_hashes": "full source, simulator, analysis and this protocol are hashed before generating seeds",
+    "decision_boundary": "selectors receive only public catalogue and their own query callback; exhaustive reference used for scoring after decisions",
+    "no_favorable_exclusions": true,
+    "replay": "replay at least one independent scene from sealed sources"
+  },
+  "full_budget_256": {
+    "budget": 256,
+    "methods": [
+      "cora_complete_12_to_13_repeats",
+      "od_linbai",
+      "sequential_halving",
+      "alieva_multiphase",
+      "zhu_fixed_budget"
+    ],
+    "cora_design": "Observe each of 20 organizations 12 times, then the first 16 once more; deterministic repetitions add no new information",
+    "zhu": "Zhu et al. Algorithms 3-4 based implementation, zeta=1; finite design uses numerical optimization and QR rounding, ordered additive features; no published guarantee claimed",
+    "notes": "Same complete access and 256 maximum queries; actual allocations are reported; Zhu requires all targets experimentally accessible"
+  }
+}

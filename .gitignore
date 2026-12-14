@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local manuscripts, formal proofs, simulator checkout and large archives.
+# Tracked experiment records remain versioned even when their directory is ignored.
+/paper/
+/proofs/
+/third_party/brasier/
+/outputs/
+/imports/
+/experiments/

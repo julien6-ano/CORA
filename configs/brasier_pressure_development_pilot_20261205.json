@@ -1,0 +1,19 @@
+{
+  "purpose": "Exploratory development only; never use territories for calibration or final assessment; no shared refill capacity is simulated",
+  "scene_seeds": {"forecast_day": 68751100, "open_season": 68751101},
+  "regimes": {
+    "central": {"ff_water": 8, "drone_energy": 160.0, "spread_rate": 0.20},
+    "lower_pressure": {"ff_water": 12, "drone_energy": 200.0, "spread_rate": 0.12},
+    "higher_pressure": {"ff_water": 4, "drone_energy": 80.0, "spread_rate": 0.30}
+  },
+  "observations_per_organization": 16,
+  "reference_per_organization": 16,
+  "observation_organizations": 12,
+  "horizon": 120,
+  "design": "fixed rank-first experiments, restricted access: hide block states (1,1) and (2,2); all methods use the same observations and costs",
+  "methods": ["conditioned", "affine", "best_observed", "best_observed_mean", "point_estimate", "status_quo"],
+  "structural_bound": 0.1,
+  "noise_failure_probability": 0.05,
+  "semantics": "individual drone batteries, individual firefighter water capacity and common fire dynamics; no contention for recharging or refill",
+  "limitations": "One fixed territory per context, same episode keys across regimes; small finite independent reference banks; no inference on the population, H3 assumed and no deployment authorization"
+}

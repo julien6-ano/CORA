@@ -1,0 +1,3 @@
+[submodule "third_party/JaxMARL"]
+	path = third_party/JaxMARL
+	url = https://github.com/FLAIROx/JaxMARL.git

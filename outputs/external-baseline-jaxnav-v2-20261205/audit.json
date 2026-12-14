@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "seal_sha256": "454a43dd1093aaeab3ab180fa24074cd4f98902546b9c2a75ce0ab5f33195cd4",
+  "unit_count": 200,
+  "view_counts": {
+    "jaxnav/isolated/full/breadth": 200,
+    "jaxnav/isolated/full/decision": 200,
+    "jaxnav/isolated/full/rank_repeat": 200,
+    "jaxnav/isolated/restricted/breadth": 200,
+    "jaxnav/isolated/restricted/decision": 200,
+    "jaxnav/isolated/restricted/rank_repeat": 200,
+    "jaxnav/shared/full/breadth": 200,
+    "jaxnav/shared/full/decision": 200,
+    "jaxnav/shared/full/rank_repeat": 200,
+    "jaxnav/shared/restricted/breadth": 200,
+    "jaxnav/shared/restricted/decision": 200,
+    "jaxnav/shared/restricted/rank_repeat": 200
+  },
+  "checks": [
+    "identity, protocol, seal and every artifact hash",
+    "raw probe counts, means, budgets and reference values",
+    "selected gains and regret recomputed from native graph costs"
+  ],
+  "limitations": [
+    "LP solutions not independently re-solved",
+    "finite-sample H3 is checked separately, conditional/marginal scope only"
+  ]
+}

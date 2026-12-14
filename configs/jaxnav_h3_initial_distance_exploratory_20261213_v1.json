@@ -1,0 +1,9 @@
+{
+  "scope": "post-hoc calibration-only diagnostic; no final scenes read",
+  "context": "shared",
+  "feature": "minimum Euclidean distance between initial positions of agents 0-2 and 3-5",
+  "distance_cut": 2.0,
+  "alphas": ["0.1", "0.04"],
+  "selection_notice": "The distance cut was selected after inspecting calibration covariates; this is not a preregistered calibration or a claim of coverage.",
+  "future_protocol": "Fix the feature and cut on separate development scenes before collecting independent calibration and evaluation scenes."
+}

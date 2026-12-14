@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "analysis_sha256": "f521fbe802db5e370978d2013fe4cbe122d4b786335453340231ee2f033751a9",
+  "seal_sha256": "454a43dd1093aaeab3ab180fa24074cd4f98902546b9c2a75ce0ab5f33195cd4",
+  "scene_count": 200,
+  "checked_method_records": 6400,
+  "checked_queries": 679792,
+  "errors": [],
+  "limitations": [
+    "Does not independently re-run external optimizers or solve LPs",
+    "Does not establish exchangeability or marginal H3 on every scene",
+    "Query backend reuses the conditionally deterministic physical catalogue"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "territories": 80,
+  "groups": 28,
+  "numeric_checks": 6000,
+  "maximum_absolute_error": 0.0,
+  "scope": "Independent paired score, oracle, Monte Carlo radii and bootstrap reconstruction from archived reference banks; no re-solving of method decisions.",
+  "first_attempt": "Failed before completion due to tuple/string concatenation in diagnostic label; corrected in this independent audit only."
+}

@@ -1,0 +1,22 @@
+{
+  "purpose": "Development-stage feasibility rule; not a preregistered final hypothesis or a guarantee of statistical power",
+  "contexts": ["forecast_day", "open_season"],
+  "calibration_scenes_per_context": 80,
+  "assessment_scenes_per_context": 200,
+  "calibration_organizations": 36,
+  "decision_organizations": 12,
+  "assessment_reference_organizations": 36,
+  "pilot_observation_organizations": 11,
+  "pilot_reference_organizations": 36,
+  "episodes_per_organization": 4096,
+  "budget_multiplier": 1.5,
+  "decision_noise_failure_probability": 0.04,
+  "noise_contrasts": 11,
+  "calibration_reference_failure_probability": 0.01,
+  "calibration_contrasts": 35,
+  "illustrative_signal_scale": 0.003,
+  "signal_scale_status": "Indicative raw signal from earlier development observations, not a minimum meaningful effect and not a prespecified hypothesis threshold",
+  "cost_note": "Scale per-territory time for 11+36 pilot organizations linearly to 12+36 final and 36 calibration organizations; all banks are charged. Estimated compute excludes dispatch, extra replay, numerical analysis and remaining JaxNav work and is not a guaranteed bound.",
+  "storage_note": "Minimum numeric array storage uses float64 for per-episode returns; 50% margin is added but code, metadata, keys, logs and duplicate archives are additional.",
+  "family_note": "Bernstein radius is conditional on bounded support, i.i.d. episode keys and fixed contrast family; 4% is only the decision-noise allocation. It does not validate H3 or H1, nor guarantee scene-level or trajectory safety."
+}

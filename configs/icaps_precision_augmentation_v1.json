@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "study": "icaps-precision-augmentation-v1",
+  "created_date": "2026-11-28",
+  "purpose": "Separate experiment additions restoring identification from additions attaining a declared contrast precision; no positive adoption or regret outcome is required",
+  "seed_ranges": {
+    "development": [91500, 91504],
+    "pilot": [91600, 91600],
+    "assessment": [91700, 91729]
+  },
+  "allowed_pilot_archives": ["outputs/icaps-precision-augmentation-pilot-v1"],
+  "supports": ["path_3", "path_5", "path_7", "disconnected"],
+  "local_states": 6,
+  "budgets": [128, 256, 512, 1024],
+  "primary_budget": 256,
+  "addition_counts": [0, 1, 2, 4],
+  "precision_targets": [0.7, 1.1, 1.5],
+  "primary_precision": 1.1,
+  "declared_eta": 0.2,
+  "noise_proxy_std": [0.0, 0.05],
+  "residuals": ["uniform", "boundary", "additive", "misspecified"],
+  "misspecified_residual_scale": 2.0,
+  "delta": 0.05,
+  "methods": ["repeat", "rank_greedy", "precision_greedy"],
+  "target": "11 against observed baseline 00; 11 cannot be measured by any method",
+  "experimental_access": "Initial declared support plus any of the other 36 controlled organizations except 11; all organizations are normatively admissible; access restriction is imposed",
+  "allocation": "Every plan spends exactly B observations, balanced by sorted catalogue index over the final selected pool; remainder goes to smallest indices. Plans and affine weights are fixed before outcomes. Prefix per-organization noise streams are shared across all methods, supports and budgets within an independent seed",
+  "addition_rule": "repeat adds zero organizations even at nominal k>0; the other methods add exactly k distinct accessible organizations. rank_greedy maximizes numerical rank, then uses catalogue index. precision_greedy minimizes the complete balanced-allocation affine radius after each tentative addition; ties at 1e-10 use larger rank then catalogue index. It is a greedy heuristic, not a globally optimal design",
+  "precision_definition": "Uniform affine contrast half-width from the joint coordinate-noise box plus eta times residual amplification. A finite radius <= epsilon does not imply a positive gain or authorize an adoption",
+  "costs": "One unit per noisy observation, all B charged. Also report number of distinct newly introduced organizations. Known deployment cost is .01 per changed block and never substitutes for experimental cost",
+  "analysis": {
+    "primary_metrics": ["target_identifiable", "target_radius", "precision_attained", "logical_queries", "new_organizations"],
+    "deterministic_designs": "Public radius/precision/cost contrasts are computed once per fixed design, not treated as 30 independent outcomes or subjected to bootstrap inference",
+    "primary_family": "At B=256, report precision_greedy minus repeat and rank_greedy for four supports x two noise levels x k=1/2/4: 48 deterministic design contrasts. epsilon=1.1 is primary; epsilon .7/1.5 are declared sensitivity analyses",
+    "secondary_metrics": ["finite_intervals_simultaneously_covered", "coverage_all_targets", "target_interval_covered", "target_positive_lower", "target_selected", "proposal_regret", "proposal_harmful", "proposal_abstained", "proposal_untested"],
+    "secondary_regret_family": "At B=256, four supports x two noise levels x k=1/2/4 x uniform/boundary/additive x two comparators: 144 paired regret comparisons. Misspecified-bound conditions are reported separately and do not claim a certificate",
+    "secondary_regret_family_size": 144,
+    "bootstrap_resamples": 5000,
+    "bootstrap_seed": 20261130,
+    "coverage_intervals": "Descriptive 95% Clopper-Pearson intervals by group; not simultaneous and not equivalence tests",
+    "include_all_completed_units": true
+  },
+  "exact_reference": {
+    "local_states": 3,
+    "max_configurations": 8,
+    "scope": "All eight candidate subsets on one declared 3x3 fixture, minimizing the same pre-outcome affine radius at B/sigma; limits return unresolved without an optimum"
+  },
+  "resources": {
+    "process_cpu_hours_cap": 1,
+    "new_revision_core_hours_cap": 64,
+    "local_revision_cpu_hours_cap": 8,
+    "workers": 4,
+    "numerical_threads_per_worker": 1,
+    "training": false,
+    "gpu": false,
+    "accounting": "This new study is charged in addition to earlier local characterization costs; no OAR reservation or physical campaign is authorized"
+  },
+  "gate": "Final controlled execution requires an explicit post-review authorization flag after source/protocol freeze. HOLD_PHYSICAL remains in force; this study neither releases it nor establishes novelty"
+}

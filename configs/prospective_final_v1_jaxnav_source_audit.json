@@ -1,0 +1,7 @@
+{
+  "pilot": "outputs/prospective_grid5000/cora-prospective-pilot64-20261205-a/remote/output/manifest.json",
+  "final_config": "configs/prospective_final_v1.json",
+  "paths_checked": 95,
+  "differing_paths": [],
+  "limitation": "Source fingerprint comparison only; runtime package versions are checked independently."
+}

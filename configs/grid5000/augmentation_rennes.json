@@ -1,0 +1,17 @@
+{
+  "host": "jsoule@rennes.grid5000.fr",
+  "jump": "g5k",
+  "remote_base": "/home/jsoule/cora-grid5000",
+  "cluster": "paradoxe",
+  "queue": "default",
+  "cores": 8,
+  "workers": 4,
+  "pilot_walltime": "01:00:00",
+  "main_walltime": "08:00:00",
+  "checkpoint_seconds": 300,
+  "poll_seconds": 60,
+  "max_jobs": 6,
+  "scientific_protocol": "augmentation-v1",
+  "protocol_config": "configs/augmentation_v1.json",
+  "priority_review": "docs/augmentation_priority_review.json"
+}

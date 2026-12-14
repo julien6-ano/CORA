@@ -1,0 +1,35 @@
+{
+  "stage": "after submission, before inspecting final data",
+  "created_utc": "2026-12-05T19:22:24.747329+00:00",
+  "main_protocol_sha256": "8786d9ef5c202e506e1f857530ca76ec8bd527f89310436bd8e8d5c78b3d65fb",
+  "source_sha256": {
+    "scripts/analyze_brasier_external_cohort.py": "4c9b0f90a0caacb62f40cbc0c1755b5efe6aeae004fbba5943024e8c9540c489",
+    "scripts/replay_brasier_external_baselines.py": "f5abf19c4576bb2d43cd5df09acb262ca9e16230e6d25be12c8eda3ae0acb98a",
+    "src/cora/benchmarks/zhu_fixed_budget.py": "7198371404991770a89bf6ef632535c64d9b7efd0ff9ba701589dddf758a8e73",
+    "scripts/analyze_brasier_zhu256_secondary_v2.py": "1c08c3e1548ec5194d9a1762425a50eb92c6991c71b9b6bdf6e6653b1d235df0"
+  },
+  "purpose": "exploratory secondary comparison with Zhu; never changes the primary frozen 2816-episode analysis",
+  "seeds": "same 80 independently sampled territories as the main frozen protocol",
+  "design": {
+    "budget_per_method": 256,
+    "cora_counts": "23 per organization plus 3 on baseline",
+    "targets": 11,
+    "methods": [
+      "conditioned",
+      "point_estimate",
+      "rage_budgeted",
+      "alieva_single_phase",
+      "od_linbai",
+      "sequential_halving",
+      "zhu"
+    ],
+    "primary_estimand": "mean paired regret CORA minus each external comparator, separately by context",
+    "reference_alpha": 0.01,
+    "reference_family": "80 territories x 5 comparators; gain family 80 x 7 methods separately",
+    "scene_alpha": 0.04,
+    "scene_family": "2 contexts x 5 comparators; 20000 percentile scene bootstrap samples",
+    "caveats": "after job submission; no final result read; exploratory, H3=.1 assumed, iid/support and approximate bootstrap conditional"
+  },
+  "previous_addendum_sha256": "d60a90be2e5b6abeb9efb6126240e22272a0d1de908ba33e9d1bd1adcc2bd437",
+  "change": "Secondary analyzer now verifies all scientific source hashes from the primary protocol before analysis; no results inspected."
+}

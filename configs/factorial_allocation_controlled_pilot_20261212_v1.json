@@ -1,0 +1,27 @@
+{
+  "format": "cora-factorial-allocation-controlled-pilot-v1",
+  "purpose": "Exploratory controlled check of fixed star allocations; not a native simulator study.",
+  "settings": [
+    {"groups": 4, "star_samples_per_edit": [130, 515, 2060]},
+    {"groups": 8, "star_samples_per_edit": [513, 2052, 8208]}
+  ],
+  "conditions": ["all_positive", "mixed", "all_negative", "zero"],
+  "methods": ["unequal_star", "uniform_star", "best_observed", "point_uniform", "status_quo"],
+  "trials_per_cell": 500,
+  "assessment_seed": 2397103001,
+  "bootstrap_seed": 2397103002,
+  "bootstrap_resamples": 2000,
+  "signal_total": 0.4,
+  "baseline_mean": 0.5,
+  "sigma_proxy": 0.5,
+  "delta": 0.05,
+  "model_residual_bound": 0.0,
+  "cost_per_change": 0.0,
+  "limitations": [
+    "The additive model and Bernoulli noise support are known by construction, with no calibration cost.",
+    "Logical observation budgets match; binomial draws aggregate samples and do not measure physical collection time.",
+    "Each uncertainty unit is an independent Monte Carlo draw from the same controlled world, not an independent scene; budget settings use distinct random streams.",
+    "Results are exploratory and concern neither JaxNav nor BRASIER.",
+    "A local freeze and hashes do not independently attest when protocol decisions were made."
+  ]
+}
